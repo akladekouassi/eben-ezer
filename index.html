@@ -56,7 +56,9 @@ em,.it{font-style:italic}
 
 /* Header */
 .hdr{position:fixed;inset:0 0 auto;z-index:50;transition:background .5s,box-shadow .5s,padding .5s;padding:22px 0}
-.hdr.scrolled{background:#f6f1e7d9;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line);padding:12px 0}
+.hdr::before{content:"";position:absolute;inset:0;z-index:-2;opacity:0;transition:opacity .5s;background:#f6f1e7d9;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+.hdr.scrolled{padding:12px 0}.hdr.scrolled::before{opacity:1}
+.menu-open .hdr::before{opacity:0}
 .hdr .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px}
 .brand{display:flex;align-items:center;gap:12px}
 .brand svg{width:46px;height:46px;transition:transform 1.2s var(--ease)}
@@ -68,6 +70,7 @@ em,.it{font-style:italic}
 .nav a:hover,.nav a.on{color:var(--foret)}
 .nav a.on::after{content:"";position:absolute;left:50%;bottom:0;width:14px;height:9px;transform:translateX(-50%);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 9'%3E%3Cpath d='M1 8C4 2 9 0 13 1C11 5 7 8 1 8Z' fill='%23BE9A55'/%3E%3C/svg%3E") no-repeat center/contain}
 .hdr .btn{padding:.85em 1.3em;font-size:.8rem}
+.nav .nav-rdv{display:none}
 .burger{display:none;background:none;border:0;width:44px;height:44px;padding:10px;cursor:pointer}
 .burger span{display:block;height:1.5px;background:var(--foret);margin:6px 0;transition:transform .4s var(--ease),opacity .3s}
 .menu-open .burger span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
@@ -76,7 +79,11 @@ em,.it{font-style:italic}
 @media (max-width:1120px){
   .nav{position:fixed;inset:0;flex-direction:column;justify-content:center;gap:4px;background:var(--lin);opacity:0;visibility:hidden;transition:opacity .5s,visibility .5s;z-index:-1}
   .menu-open .nav{opacity:1;visibility:visible}
-  .nav a{font:500 1.9rem/1.2 var(--serif);color:var(--foret)}
+  .nav a{font:500 1.9rem/1.2 var(--serif);color:var(--foret);padding:.35em .85em}
+  .nav{height:100dvh;padding:90px 0 40px;overflow:auto}
+  .menu-open{overflow:hidden}
+  .nav .nav-rdv{display:inline-flex;margin-top:22px}
+  .menu-open .fab,.menu-open .ribbon{opacity:0;pointer-events:none}
   .burger{display:block}
   .hdr .btn.desk{display:none}
 }
@@ -511,6 +518,7 @@ section{position:relative}
       <a href="#a-propos" data-nav>À propos</a>
       <a href="#tarifs" data-nav>Tarifs</a>
       <a href="#contact" data-nav>Contact</a>
+      <button class="btn nav-rdv" data-rdv>Prendre rendez-vous <svg><use href="#arrowleaf"/></svg></button>
     </nav>
     <button class="btn desk" data-rdv>Prendre rendez-vous <svg><use href="#arrowleaf"/></svg></button>
     <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
