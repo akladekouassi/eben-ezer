@@ -1166,7 +1166,7 @@ addEventListener('resize', () => document.body.classList.contains('rdv-open') &&
 /* ---------- init ---------- */
 const start = location.hash.slice(1) || 'accueil';
 show(pages[start] ? start : 'accueil');
-if (sessionStorage.getItem('ebz-intro') && !new URLSearchParams(location.search).has('intro')) { introDone = true; intro.classList.add('gone'); intro.setAttribute('hidden', ''); arm($('.page.active')); }
+if (new URLSearchParams(location.search).has('embed') || (sessionStorage.getItem('ebz-intro') && !new URLSearchParams(location.search).has('intro'))) { introDone = true; intro.classList.add('gone'); intro.setAttribute('hidden', ''); arm($('.page.active')); }
 else { document.fonts && document.fonts.ready ? document.fonts.ready.then(playIntro) : playIntro(); }
 })();
 </script>
