@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cabinet Eben-Ezer · Art-thérapie & relation d'aide · Montpellier</title>
-<meta name="description" content="Art-thérapie et relation d'aide à Montpellier et en Île-de-France. Un espace doux pour mettre des mots sur les maux et des couleurs sur les douleurs.">
+<meta name="description" content="Art-thérapie et relation d'aide à Montpellier, en Île-de-France et en visio. Un espace doux pour mettre des mots sur les maux et des couleurs sur les douleurs.">
 <meta name="robots" content="noindex">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -116,7 +116,7 @@ section{position:relative}
 /* HERO */
 .hero{min-height:100svh;display:flex;align-items:center;padding:130px 0 70px}
 .hero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(30px,5vw,80px);align-items:center}
-.hero h1{margin:.45em 0 .4em}
+.hero h1{margin:.45em 0 .4em;font-size:clamp(2.1rem,4.3vw,3.7rem);line-height:1.12}
 .hero h1 .paint{position:relative;display:inline-block;color:var(--foret);z-index:0}
 .hero h1 .paint i{position:absolute;z-index:-1;inset:8% -6% -2% -6%;border-radius:50%;filter:url(#wc);opacity:0;transform:scale(.4);transition:opacity 1.6s var(--ease),transform 2s var(--ease)}
 .hero h1 .paint.p1 i{background:radial-gradient(closest-side,#b7c59acc,#8fa37a55 60%,#8fa37a00)}
@@ -271,7 +271,7 @@ section{position:relative}
 
 /* Inner pages */
 .phero{padding:170px 0 70px;position:relative}
-.phero h1{font-size:clamp(2.6rem,6vw,5rem);margin:.4em 0 .3em;max-width:14em}
+.phero h1{font-size:clamp(2.2rem,4.8vw,4rem);margin:.4em 0 .3em;max-width:14em}
 .phero .lead{max-width:40em}
 .crumbs{font-size:.8rem;color:var(--ink2);margin-bottom:24px}
 .crumbs a{color:var(--sauge)}
@@ -332,15 +332,15 @@ section{position:relative}
 .rdv-open{overflow:hidden}
 .drawer::before{content:"";position:absolute;left:-70px;top:0;bottom:0;width:72px;background:var(--lin);clip-path:path('M72 0 C30 120 60 240 30 360 C10 450 50 560 26 680 C10 760 40 860 72 1000 L72 0Z');pointer-events:none}
 .dhead{padding:30px clamp(26px,5vw,44px) 10px;display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
-.dhead h2{font-size:2.2rem}
+.dhead h2{font-size:clamp(1.7rem,6.4vw,2.2rem);white-space:nowrap}
 .x{background:none;border:1px solid var(--line);width:44px;height:44px;border-radius:50%;cursor:pointer;color:var(--foret);font-size:1.1rem;flex:none;transition:transform .6s var(--ease),border-color .3s}
 .x:hover{transform:rotate(90deg);border-color:var(--or)}
-.progress{position:relative;margin:18px clamp(26px,5vw,44px) 6px;height:40px}
+.progress{position:relative;margin:14px clamp(26px,5vw,44px) 22px;height:40px;flex:none}
 .progress svg.br{position:absolute;inset:0;width:100%;height:40px;overflow:visible}
 .progress .pleaf{position:absolute;top:2px;left:0;width:26px;height:26px;transition:left 1s var(--ease),transform 1s var(--ease)}
 .progress .labels{position:absolute;inset:auto 0 -10px;display:flex;justify-content:space-between;font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2);font-weight:700}
 .progress .labels span.on{color:var(--or)}
-.dbody{flex:1;overflow:auto;padding:30px clamp(26px,5vw,44px) 30px;position:relative}
+.dbody{flex:1;min-height:0;overflow:auto;padding:22px clamp(26px,5vw,44px) 30px;position:relative;border-top:1px solid var(--line)}
 .stp{display:none}
 .stp.on{display:block;animation:stepIn .9s var(--ease)}
 @keyframes stepIn{from{opacity:0;transform:translate3d(30px,10px,0) rotate(1deg)}to{opacity:1;transform:none}}
@@ -425,6 +425,74 @@ section{position:relative}
 .cur-dot.on{opacity:.9}
 @media (pointer:coarse){.cur,.cur-dot{display:none}}
 
+/* V2 : retours d'Emmanuelle (25/12/2026) */
+.pad.tight{padding-top:clamp(60px,7vw,96px)}
+.feel.soft{grid-template-columns:repeat(4,1fr);gap:14px}
+.feel.soft .card{padding:22px 22px 20px;border-radius:20px 20px 20px 6px;background:transparent}
+.feel.soft .card h3{font-size:1.2rem}
+.feel.soft .card p{font-size:.88rem}
+.feel.soft .card.wide{grid-column:1/-1;background:var(--foret);padding:24px 30px;justify-content:space-between}
+.sec-head.small{margin-bottom:34px}
+.sec-head.small h2{font-size:clamp(1.6rem,2.8vw,2.3rem)}
+@media (max-width:900px){.feel.soft{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.feel.soft{grid-template-columns:1fr}.feel.soft .card.wide{align-items:flex-start}}
+.portrait .frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% 50%}
+.portrait .sig{bottom:-60px;right:-6px}
+.offer .art{inset:0 0 auto;width:100%;height:270px}.offer{padding-top:290px}
+@media (max-width:820px){.offer .art{height:250px}.offer{padding-top:240px}}
+.brand small{white-space:nowrap}
+@media (max-width:420px){.brand small{letter-spacing:.14em}}
+.place>div{min-width:0}.place span{overflow-wrap:anywhere}
+.contact-grid>*{min-width:0}
+.back{white-space:nowrap}
+.medium>*{min-width:0}@media (max-width:360px){.medium{grid-template-columns:1fr}}
+@media (max-width:360px){.dfoot .btn{padding-inline:1.2em}}
+@media (max-width:900px){.price.feat{order:-1}.portrait{margin-bottom:44px}.portrait .sig{right:0}}
+.media-list{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 26px;padding:0;list-style:none}
+.media-list li{padding:.65em 1.15em;border-radius:99px;border:1px solid #2f4a3a2e;background:var(--lin2);font-size:.9rem;font-weight:500;color:var(--foret)}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.trio.q{grid-template-columns:repeat(4,1fr)}
+.trio>div{border-radius:22px;padding:28px 26px;background:var(--lin2);border:1px solid var(--line)}
+.trio b{display:block;font:500 1.45rem/1.2 var(--serif);color:var(--foret);margin-bottom:8px}
+.trio span{font-size:.93rem;color:var(--ink2)}
+@media (max-width:1000px){.trio.q{grid-template-columns:1fr 1fr}}
+@media (max-width:760px){.trio,.trio.q{grid-template-columns:1fr}}
+/* fil d'une séance */
+.flow{position:relative;max-width:900px;display:grid;gap:18px;list-style:none;margin:0;padding:0}
+.flow::before{content:"";position:absolute;left:26px;top:20px;bottom:40px;width:1px;background:linear-gradient(var(--or2),#d8bf8a40)}
+.flow>li{position:relative;padding-left:84px}
+.flow .n{position:absolute;left:0;top:18px;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:var(--foret);color:var(--lin);font:italic 500 1.3rem/1 var(--serif)}
+.flow .box{border-radius:24px;padding:26px 30px;background:var(--lin2);border:1px solid var(--line)}
+.flow .top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 18px;margin-bottom:.6em}
+.flow h3{font-size:1.55rem}
+.flow .dur{font:700 .74rem/1.4 var(--sans);letter-spacing:.08em;color:#8a6a2c;white-space:nowrap}
+.flow p{color:var(--ink2);font-size:.97rem;margin:0 0 .8em}
+.flow p:last-child{margin-bottom:0}
+.flow .key{font:italic 500 1.2rem/1.4 var(--serif);color:var(--foret)}
+.more{margin-top:.9em}
+.more summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:.55em;font-weight:600;font-size:.88rem;color:var(--foret);border-bottom:1px solid #be9a5580;padding-bottom:.15em}
+.more summary::-webkit-details-marker{display:none}
+.more summary::after{content:"";width:13px;height:9px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 9'%3E%3Cpath d='M1 8C4 2 9 0 13 1C11 5 7 8 1 8Z' fill='%23BE9A55'/%3E%3C/svg%3E") no-repeat center/contain;transition:transform .6s var(--ease)}
+.more[open] summary::after{transform:rotate(180deg)}
+.more>div{padding-top:16px;color:var(--ink2);font-size:.95rem}
+.more .ticks{gap:8px;margin-bottom:14px}
+@media (max-width:620px){.flow>li{padding-left:0}.flow::before{display:none}.flow .n{position:static;margin-bottom:-22px;margin-left:18px;z-index:1;position:relative;width:46px;height:46px;top:0}.flow .box{padding:36px 22px 24px}}
+.ways{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.ways .panel h3{margin:.6em 0 .5em}
+.ways .panel p{color:var(--ink2);font-size:.97rem}
+@media (max-width:820px){.ways{grid-template-columns:1fr}}
+.timebar{display:flex;border-radius:18px;overflow:hidden;font-size:.86rem;font-weight:600;text-align:center}
+.timebar div{padding:16px 10px;background:#DDE3CF;color:var(--foret);flex:1.6}
+.timebar div.big{flex:5;background:var(--foret);color:var(--lin)}
+.timebar small{display:block;font-weight:500;opacity:.85}
+@media (max-width:620px){.timebar{flex-direction:column}}
+.cycle{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5vw,70px);align-items:center}
+.cycle figure{margin:0;border-radius:26px 200px 26px 26px;overflow:hidden;background:#E4E9DA}
+.cycle img{width:100%;height:100%;object-fit:cover;aspect-ratio:5/4}
+@media (max-width:900px){.cycle{grid-template-columns:1fr}.cycle figure{border-radius:26px 120px 26px 26px}}
+.pub{font-size:.8rem;color:#6d8058;font-weight:700;letter-spacing:.06em}
+.small-print{font-size:.86rem;color:var(--ink2);max-width:46em}
+
 /* Demo ribbon */
 .ribbon{position:fixed;left:16px;bottom:16px;z-index:59;font:700 .6rem/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#8d7a58;background:#f6f1e7e6;border:1px dashed #cdb78e;padding:.7em 1em;border-radius:99px;backdrop-filter:blur(6px)}
 @media (max-width:620px){.ribbon{display:none}}
@@ -467,6 +535,7 @@ section{position:relative}
   <symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="9.5" r="2.4" fill="currentColor"/></symbol>
   <symbol id="heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10Z" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
   <symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="video" viewBox="0 0 24 24"><rect x="3" y="6.5" width="12.5" height="11" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M15.5 11l5-3v8l-5-3Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
   <!-- watercolor scenes -->
   <symbol id="scene-art" viewBox="0 0 400 520" preserveAspectRatio="xMidYMid slice">
     <g filter="url(#wc)">
@@ -543,10 +612,11 @@ section{position:relative}
         <p class="lead" data-r style="--i:3">Un espace doux et confidentiel pour déposer ce qui pèse, et laisser émerger ce qui apaise. À votre rythme. <strong style="color:var(--foret);font-weight:600">Aucun talent artistique n'est nécessaire.</strong></p>
         <div class="hero-cta" data-r style="--i:4">
           <button class="btn mag" data-rdv>Prendre rendez-vous <svg><use href="#arrowleaf"/></svg></button>
-          <a class="btn ghost mag" href="#art-therapie">Découvrir l'art-thérapie</a>
+          <button class="btn ghost mag" type="button" data-scroll="accompagnements">Découvrir les accompagnements</button>
         </div>
         <div class="hero-facts" data-r style="--i:5">
-          <span><svg><use href="#pin"/></svg>Cabinet à Montpellier · Île-de-France</span>
+          <span><svg><use href="#pin"/></svg>Au cabinet à Montpellier</span>
+          <span><svg><use href="#video"/></svg>En visio, où que vous soyez</span>
           <span><svg><use href="#lock"/></svg>Cadre confidentiel et bienveillant</span>
           <span><svg><use href="#heart"/></svg>Enfants, adolescents, adultes</span>
         </div>
@@ -564,27 +634,11 @@ section{position:relative}
   </section>
 
   <div class="marquee" aria-hidden="true"><div class="track">
-    <span>Peinture</span><span>Collage</span><span>Argile</span><span>Écriture</span><span>Dessin</span><span>Parole</span><span>Couleurs</span><span>Écoute</span>
-    <span>Peinture</span><span>Collage</span><span>Argile</span><span>Écriture</span><span>Dessin</span><span>Parole</span><span>Couleurs</span><span>Écoute</span>
+    <span>Peinture</span><span>Dessin</span><span>Collage</span><span>Modelage</span><span>Écriture</span><span>Musique</span><span>Danse</span><span>Photographie</span><span>Parole</span><span>Couleurs</span><span>Écoute</span>
+    <span>Peinture</span><span>Dessin</span><span>Collage</span><span>Modelage</span><span>Écriture</span><span>Musique</span><span>Danse</span><span>Photographie</span><span>Parole</span><span>Couleurs</span><span>Écoute</span>
   </div></div>
 
-  <section class="pad">
-    <div class="wrap">
-      <div class="sec-head">
-        <span class="eyebrow" data-r>Peut-être vous reconnaissez-vous</span>
-        <h2 class="words" data-split>Quand les mots ne suffisent plus, la main peut prendre le relais.</h2>
-      </div>
-      <div class="feel">
-        <article class="card" data-r style="--i:0"><span class="num">i.</span><h3>Vous tournez en rond</h3><p>Les mêmes schémas reviennent, malgré vos efforts. Vous aimeriez comprendre ce qui se rejoue.</p></article>
-        <article class="card" data-r style="--i:1;--c:#cdb0a677"><span class="num">ii.</span><h3>Les mots ne viennent pas</h3><p>Ce que vous ressentez est difficile à dire. Les couleurs et les formes ouvrent un autre chemin.</p></article>
-        <article class="card" data-r style="--i:2;--c:#d8bf8a88"><span class="num">iii.</span><h3>Une épreuve à traverser</h3><p>Deuil, séparation, choc, maladie : un espace pour déposer, sans jugement, ce qui a été vécu.</p></article>
-        <article class="card" data-r style="--i:3;--c:#7fa29566"><span class="num">iv.</span><h3>Fatigue, anxiété, perte de sens</h3><p>Le corps et le moral tirent la sonnette d'alarme. Il est temps de prendre soin de vous.</p></article>
-        <article class="card wide" data-r style="--i:4"><div><span class="num">v.</span><h3>« Mais je ne sais pas dessiner… »</h3><p>Ce n'est pas un cours d'art. Rien n'est jugé, rien n'est noté : seul compte ce que la création vous fait vivre et comprendre.</p></div><button class="btn goldb mag" data-rdv style="flex:none">Faire un premier pas</button></article>
-      </div>
-    </div>
-  </section>
-
-  <section class="pad" style="padding-top:0">
+  <section class="pad tight" id="accompagnements">
     <div class="wrap">
       <div class="sec-head center">
         <span class="eyebrow" data-r>Deux chemins, une même attention</span>
@@ -595,16 +649,16 @@ section{position:relative}
           <svg class="art" aria-hidden="true"><use href="#scene-art"/></svg>
           <span class="eyebrow">Créer pour se dire</span>
           <h3>Art-thérapie</h3>
-          <p>Peinture, collage, argile, écriture… La création devient un langage pour exprimer ce qui ne se dit pas, et transformer la douleur en mouvement.</p>
-          <ul><li>Individuel</li><li>Enfants & adultes</li><li>Ateliers collectifs</li></ul>
+          <p>Mettre en mouvement ce qui est resté caché à l'intérieur de soi : par la matière, le corps, la musique ou les mots, selon ce qui vous convient.</p>
+          <ul><li>Individuel ou en groupe</li><li>Enfants, ados & adultes</li><li>Au cabinet ou en visio</li></ul>
           <span class="link">Découvrir <svg width="18" height="18"><use href="#arrowleaf"/></svg></span>
         </a>
         <a class="offer o2" href="#relation-aide" data-r style="--i:1">
           <svg class="art" aria-hidden="true"><use href="#scene-talk"/></svg>
           <span class="eyebrow">Être écouté·e vraiment</span>
           <h3>Relation d'aide</h3>
-          <p>Un temps d'écoute active et bienveillante pour démêler ce qui vous traverse, retrouver vos ressources et avancer pas à pas.</p>
-          <ul><li>Individuel</li><li>Adolescents & adultes</li><li>Au cabinet</li></ul>
+          <p>Un espace d'écoute, de dialogue et de réflexion pour démêler ce qui vous traverse, retrouver vos ressources et avancer pas à pas.</p>
+          <ul><li>Libre ou avec un parcours</li><li>Adolescents & adultes</li><li>Au cabinet ou en visio</li></ul>
           <span class="link">Découvrir <svg width="18" height="18"><use href="#arrowleaf"/></svg></span>
         </a>
       </div>
@@ -622,10 +676,26 @@ section{position:relative}
           <path d="M0 30 C150 -5 250 60 380 28 S620 0 760 32 S920 50 1000 20" fill="none" stroke="#D9C7A6" stroke-width="2"/>
           <path id="branchDraw" d="M0 30 C150 -5 250 60 380 28 S620 0 760 32 S920 50 1000 20" fill="none" stroke="#BE9A55" stroke-width="2.2" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
         </svg>
-        <div class="step" data-r style="--i:0"><span class="dot">1</span><h3>Un premier échange</h3><p>Par téléphone ou par message, on fait connaissance. Vous dites ce qui vous amène, sans engagement.</p></div>
-        <div class="step" data-r style="--i:1"><span class="dot">2</span><h3>La séance découverte</h3><p>On pose ensemble le cadre, vos besoins, vos objectifs. Vous découvrez les médiations possibles.</p></div>
+        <div class="step" data-r style="--i:0"><span class="dot">1</span><h3>Un premier échange</h3><p>Par téléphone, par message ou en visio, on fait connaissance. Vous dites ce qui vous amène, sans engagement.</p></div>
+        <div class="step" data-r style="--i:1"><span class="dot">2</span><h3>La séance découverte</h3><p>C'est l'entretien préliminaire : on pose ensemble le cadre, vos besoins et vos objectifs, au cabinet ou en visio.</p></div>
         <div class="step" data-r style="--i:2"><span class="dot">3</span><h3>Le cheminement</h3><p>Séance après séance, on crée, on parle, on observe. Ce qui était figé se remet en mouvement.</p></div>
         <div class="step" data-r style="--i:3"><span class="dot">4</span><h3>Les bilans</h3><p>Régulièrement, on regarde le chemin parcouru, et on ajuste. Vous restez libre à chaque étape.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad tight" style="padding-bottom:clamp(60px,7vw,96px)">
+    <div class="wrap">
+      <div class="sec-head small">
+        <span class="eyebrow" data-r>Peut-être vous reconnaissez-vous</span>
+        <h2 class="words" data-split>Quand les mots ne suffisent plus, la main peut prendre le relais.</h2>
+      </div>
+      <div class="feel soft">
+        <article class="card" data-r style="--i:0"><h3>Vous tournez en rond</h3><p>Les mêmes schémas reviennent, malgré vos efforts. Vous aimeriez comprendre ce qui se rejoue.</p></article>
+        <article class="card" data-r style="--i:1;--c:#cdb0a677"><h3>Les mots ne viennent pas</h3><p>Ce que vous ressentez est difficile à dire. Les couleurs et les formes ouvrent un autre chemin.</p></article>
+        <article class="card" data-r style="--i:2;--c:#d8bf8a88"><h3>Une épreuve à traverser</h3><p>Deuil, séparation, choc, maladie : un espace pour déposer, sans jugement, ce qui a été vécu.</p></article>
+        <article class="card" data-r style="--i:3;--c:#7fa29566"><h3>Fatigue, anxiété, perte de sens</h3><p>Le corps et le moral tirent la sonnette d'alarme. Il est temps de prendre soin de vous.</p></article>
+        <article class="card wide" data-r style="--i:4"><div><h3>« Mais je ne sais pas dessiner… »</h3><p>Ce n'est pas un cours d'art. Rien n'est jugé, rien n'est noté : seul compte ce que la création vous fait vivre et comprendre.</p></div><button class="btn goldb mag" data-rdv style="flex:none">Faire un premier pas</button></article>
       </div>
     </div>
   </section>
@@ -634,7 +704,7 @@ section{position:relative}
     <div class="wrap">
       <svg class="fall" style="--x:12%;--y:10%;--t:14s;--dl:1s" viewBox="0 0 100 140" aria-hidden="true"><use href="#leaf"/></svg>
       <svg class="fall" style="--x:78%;--y:8%;--t:16s;--dl:6s;--s:16px" viewBox="0 0 100 140" aria-hidden="true"><use href="#leaf"/></svg>
-      <blockquote data-r>« Créer, c'est déjà <span class="c c1"><i></i>se remettre en mouvement</span>. Pas pour faire beau : pour faire <span class="c c2"><i></i>vrai</span>. »</blockquote>
+      <blockquote data-r>« Créer, c'est déjà <span class="c c1"><i></i>se remettre en mouvement</span>. Pas pour faire beau : pour faire <span style="white-space:nowrap"><span class="c c2"><i></i>vrai</span>. »</span></blockquote>
       <cite>Emmanuelle · art-thérapeute</cite>
     </div>
   </section>
@@ -662,7 +732,7 @@ section{position:relative}
 
   <section class="pad" style="background:#fbf8f2aa">
     <div class="wrap about">
-      <div class="portrait" data-r="drift"><div class="ring"></div><div class="frame"><span>Photo d'Emmanuelle<br>au cabinet, lumière naturelle</span></div><div class="sig">Emmanuelle</div></div>
+      <div class="portrait" data-r="drift"><div class="ring"></div><div class="frame"><img src="img/emmanuelle.jpg" alt="Emmanuelle, art-thérapeute, souriante dans un miroir ovale, au milieu de ses pinceaux" width="1402" height="1122" loading="lazy"></div><div class="sig">Emmanuelle</div></div>
       <div>
         <span class="eyebrow" data-r>Qui suis-je</span>
         <h2 class="words" data-split style="margin:.5em 0 .4em">Je considère la personne dans sa globalité</h2>
@@ -692,11 +762,12 @@ section{position:relative}
     <div class="wrap">
       <div class="sec-head center"><span class="eyebrow" data-r>Questions fréquentes</span><h2 class="words" data-split>Vous vous demandez peut-être…</h2></div>
       <div class="faq" data-r>
-        <details><summary>Faut-il savoir dessiner ou être créatif ?</summary><div class="ans"><p>Non, pas du tout. L'art-thérapie n'est pas un cours : on ne cherche ni le beau, ni la technique. La création sert de support pour exprimer et comprendre ce que vous vivez.</p></div></details>
-        <details><summary>Combien de séances faut-il prévoir ?</summary><div class="ans"><p>Cela dépend de chacun. Certaines personnes viennent pour quelques séances, d'autres pour un accompagnement plus long. Nous en parlons ensemble dès la séance découverte, et vous restez libre à tout moment.</p></div></details>
-        <details><summary>Comment se déroule une séance ?</summary><div class="ans"><p>Un temps d'accueil et d'échange, un temps de création guidé ou libre, puis un temps pour regarder ensemble ce qui a émergé. Une séance dure environ une heure.</p></div></details>
-        <details><summary>Les séances sont-elles prises en charge ?</summary><div class="ans"><p>L'art-thérapie n'est pas remboursée par la Sécurité sociale, mais certaines mutuelles proposent une prise en charge partielle. Une facture vous est remise à chaque séance.</p></div></details>
-        <details><summary>Accompagnez-vous les enfants et les adolescents ?</summary><div class="ans"><p>Oui. L'art-thérapie est particulièrement adaptée aux plus jeunes, pour qui la création est un langage naturel. Un premier échange a lieu avec les parents.</p></div></details>
+        <details><summary>Faut-il savoir dessiner ou être créatif ?</summary><div class="ans"><p>Non, pas du tout. L'art-thérapie n'est pas un cours : on ne cherche ni le beau, ni la technique. La création sert de support pour exprimer et comprendre ce que vous vivez.</p></div></details>
+        <details><summary>Combien de séances faut-il prévoir ?</summary><div class="ans"><p>Cela dépend de chacun. Certaines personnes viennent pour quelques séances, d'autres pour un accompagnement plus long. Nous en parlons ensemble dès la séance découverte, et vous restez libre à tout moment.</p></div></details>
+        <details><summary>Comment se déroule une séance ?</summary><div class="ans"><p>En art-thérapie, la séance dure environ 1 h 30 : une présentation, un temps de création, un temps d'échange et un retour au calme. En relation d'aide, elle dure 1 h 10. Le déroulement complet est détaillé sur chaque page.</p></div></details>
+        <details><summary>Peut-on faire les séances à distance ?</summary><div class="ans"><p>Oui. Les séances peuvent se faire au cabinet, à Montpellier, ou en visio. Vous choisissez ce qui vous convient au moment de prendre rendez-vous.</p></div></details>
+        <details><summary>Les séances sont-elles prises en charge ?</summary><div class="ans"><p>L'art-thérapie n'est pas remboursée par la Sécurité sociale, mais certaines mutuelles proposent une prise en charge partielle. Une facture vous est remise à chaque séance.</p></div></details>
+        <details><summary>Accompagnez-vous les enfants et les adolescents ?</summary><div class="ans"><p>Oui. L'art-thérapie est particulièrement adaptée aux plus jeunes, pour qui la création est un langage naturel. Un premier échange a lieu avec les parents.</p></div></details>
       </div>
     </div>
   </section>
@@ -706,8 +777,8 @@ section{position:relative}
       <div class="blob" style="width:460px;height:300px;left:-120px;top:30px;background:radial-gradient(closest-side,#b7c59a88,transparent)"></div>
       <div class="blob" style="width:420px;height:300px;right:-100px;bottom:20px;background:radial-gradient(closest-side,#e3cfa588,transparent)"></div>
       <span class="eyebrow center" data-r>Premier pas</span>
-      <h2 class="words" data-split>Et si l'on commençait simplement par se parler ?</h2>
-      <p class="lead" data-r>Laissez un message en quelques secondes : Emmanuelle vous recontacte pour convenir d'un premier échange, sans engagement.</p>
+      <h2 class="words" data-split>Et si l'on commençait simplement par se parler ?</h2>
+      <p class="lead" data-r>Laissez un message en quelques secondes : Emmanuelle vous recontacte pour convenir d'un premier échange, sans engagement.</p>
       <button class="btn mag" data-rdv data-r>Prendre rendez-vous <svg><use href="#arrowleaf"/></svg></button>
     </div>
   </section>
@@ -720,27 +791,55 @@ section{position:relative}
       <div class="crumbs" data-r><a href="#accueil">Accueil</a> · Art-thérapie</div>
       <span class="eyebrow" data-r>Créer pour se dire</span>
       <h1 class="words" data-split>L'art-thérapie, un langage au-delà des mots</h1>
-      <p class="lead" data-r>L'art-thérapie utilise la création (peinture, collage, modelage, écriture) comme un moyen d'expression. Ce qui ne se dit pas trouve une forme, une couleur, et peut alors être regardé, compris, transformé.</p>
+      <p class="lead" data-r>L'art-thérapie met en mouvement ce qui est caché à l'intérieur de soi. Elle vous offre un espace pour explorer vos émotions, exprimer vos ressentis et cheminer vers une meilleure connaissance de vous-même, à travers la création artistique.</p>
       <div class="hero-cta" data-r><button class="btn mag" data-rdv>Réserver une séance découverte <svg><use href="#arrowleaf"/></svg></button></div>
     </div>
   </section>
   <section class="pad" style="padding-top:20px">
+    <div class="wrap split">
+      <div><span class="eyebrow" data-r>Bien plus que des pinceaux</span><h2 class="words" data-split style="margin:.5em 0 .5em">Mettre en mouvement, chacun à sa manière</h2>
+        <p class="lead" data-r>Certains passent par la matière, d'autres par le corps, le son ou la nature. Le médium n'est jamais imposé : il est choisi avec vous, après l'entretien préliminaire, selon vos besoins, votre sensibilité et ce avec quoi vous êtes à l'aise.</p>
+        <p class="lead" data-r><strong style="color:var(--foret);font-weight:600">Il n'est pas nécessaire de savoir dessiner, peindre ou posséder un talent artistique.</strong> Ce n'est pas le résultat qui compte, mais l'expérience que vous vivez.</p></div>
+      <div class="panel" data-r style="--i:1">
+        <h3 style="margin-bottom:.8em">Par la matière et les mots</h3>
+        <ul class="media-list"><li>Peinture</li><li>Dessin</li><li>Collage</li><li>Modelage</li><li>Écriture créative</li><li>Photographie</li></ul>
+        <h3 style="margin-bottom:.8em">Par le corps et le son</h3>
+        <ul class="media-list"><li>Expression corporelle</li><li>Danse</li><li>Musique</li></ul>
+        <h3 style="margin-bottom:.8em">Au-delà du cabinet</h3>
+        <ul class="media-list"><li>Séances en plein air</li><li>Séances en visio</li></ul>
+        <p class="muted" style="margin:0;font-size:.9rem">Cette liste est non exhaustive. Rien n'est figé : les médiums peuvent varier, se compléter ou être associés au fil de votre accompagnement.</p>
+      </div>
+    </div>
+  </section>
+  <section class="pad" style="background:#fbf8f2aa">
     <div class="wrap">
-      <div class="sec-head"><span class="eyebrow" data-r>Les médiations</span><h2 class="words" data-split>Des matières pour exprimer</h2></div>
-      <div class="medium">
-        <div data-r style="--i:0"><svg class="ico" viewBox="0 0 56 56"><g filter="url(#wc)"><circle cx="28" cy="28" r="22" fill="#B7C59A" opacity=".7"/></g><path d="M20 38l14-20" stroke="#2F4A3A" stroke-width="2.4" stroke-linecap="round"/></svg><b>Peinture</b><span>Aquarelle, gouache, encres : laisser la couleur parler.</span></div>
-        <div data-r style="--i:1"><svg class="ico" viewBox="0 0 56 56"><g filter="url(#wc)"><circle cx="28" cy="28" r="22" fill="#D8BF8A" opacity=".7"/></g><rect x="18" y="18" width="14" height="14" fill="none" stroke="#2F4A3A" stroke-width="2"/><rect x="24" y="24" width="14" height="14" fill="none" stroke="#2F4A3A" stroke-width="2"/></svg><b>Collage</b><span>Assembler des images pour composer son histoire.</span></div>
-        <div data-r style="--i:2"><svg class="ico" viewBox="0 0 56 56"><g filter="url(#wc)"><circle cx="28" cy="28" r="22" fill="#CDB0A6" opacity=".7"/></g><path d="M18 36c2-10 6-16 10-16s8 6 10 16Z" fill="none" stroke="#2F4A3A" stroke-width="2"/></svg><b>Argile</b><span>Toucher, façonner, sentir la matière se transformer.</span></div>
-        <div data-r style="--i:3"><svg class="ico" viewBox="0 0 56 56"><g filter="url(#wc)"><circle cx="28" cy="28" r="22" fill="#7FA295" opacity=".6"/></g><path d="M18 22h20M18 28h16M18 34h12" stroke="#2F4A3A" stroke-width="2" stroke-linecap="round"/></svg><b>Écriture</b><span>Poser des mots, à son rythme, sans contrainte.</span></div>
+      <div class="sec-head"><span class="eyebrow" data-r>Environ 1 h 30, à votre rythme</span><h2 class="words" data-split>Comment se déroule une séance d'art-thérapie ?</h2><p class="lead" data-r>Chaque personne est unique, chaque parcours est différent. Je vous propose un accompagnement personnalisé, fondé sur l'écoute, la bienveillance et le respect de votre rythme.</p></div>
+      <ol class="flow">
+        <li data-r><span class="n">1</span><div class="box"><div class="top"><h3>Notre première rencontre : l'entretien préliminaire</h3><span class="dur">Avant la création</span></div><p>Un temps de rencontre et d'échange. Je prends le temps de vous écouter, de découvrir votre parcours, de comprendre vos attentes, vos besoins et les difficultés que vous souhaitez aborder.</p><details class="more"><summary>Lire la suite</summary><div><p>Cet entretien se déroule dans un cadre bienveillant, confidentiel et sans jugement. Vous êtes libre de partager ce que vous souhaitez, à votre rythme. Ensemble, nous identifions les objectifs de votre accompagnement.</p><p>À l'issue de cette première rencontre, je prépare votre séance de création, en choisissant une approche artistique adaptée à vos besoins et aux objectifs que nous avons définis.</p></div></details></div></li>
+        <li data-r><span class="n">2</span><div class="box"><div class="top"><h3>La présentation de votre séance</h3><span class="dur">5 à 10 min</span></div><p>À partir de notre deuxième rencontre, je vous accueille et vous explique comment va se dérouler la séance : les étapes, les activités et les matériaux que nous allons utiliser.</p><details class="more"><summary>Lire la suite</summary><div><p>Ce moment vous permet de poser vos questions et de vous familiariser avec l'expérience qui vous attend. Il n'existe ni bonne ni mauvaise manière de créer. Vous n'avez rien à réussir, rien à prouver.</p><p class="key">L'essentiel est de vous sentir libre d'explorer et de vous exprimer.</p></div></details></div></li>
+        <li data-r><span class="n">3</span><div class="box"><div class="top"><h3>Le temps de création</h3><span class="dur">Environ 45 min</span></div><p>C'est le cœur de notre séance. Je vous invite à explorer votre créativité à travers une activité artistique préparée en fonction de vos besoins et des objectifs de votre accompagnement.</p><details class="more"><summary>Lire la suite</summary><div><p>Durant ce temps, je reste présente pour vous accompagner, vous encourager si nécessaire et respecter vos moments de silence. Je ne cherche pas à orienter votre création ni à lui donner une signification à votre place.</p><p class="key">Votre création vous appartient, tout comme le sens que vous souhaitez lui donner.</p></div></details></div></li>
+        <li data-r><span class="n">4</span><div class="box"><div class="top"><h3>Le temps d'échange et de mise en mots</h3><span class="dur">Environ 25 min</span></div><p>Comment vous êtes-vous senti pendant cette activité ? Qu'avez-vous éprouvé ? À travers des questions ouvertes, je vous accompagne dans l'exploration de vos ressentis et de ce que votre réalisation peut représenter à vos yeux.</p><details class="more"><summary>Lire la suite</summary><div><p>Je n'interprète pas votre œuvre à votre place. Je vous aide à explorer ce qu'elle signifie pour vous, sans jugement ni idée préconçue. Vous restez libre de partager vos impressions ou de garder certaines choses pour vous.</p><p>Ce temps d'échange permet de mettre des mots sur votre expérience et de favoriser une meilleure compréhension de vous-même.</p></div></details></div></li>
+        <li data-r><span class="n">5</span><div class="box"><div class="top"><h3>La clôture de notre séance</h3><span class="dur">Environ 10 min</span></div><p>Nous terminons par un moment de retour au calme et de partage. Si vous le souhaitez, vous identifiez ce que vous aimeriez retenir de cette expérience.</p><details class="more"><summary>Lire la suite</summary><div><p>Ce temps de clôture vous permet de revenir progressivement à votre quotidien et d'envisager sereinement la suite de votre accompagnement. Chaque séance constitue une étape de votre cheminement personnel.</p></div></details></div></li>
+      </ol>
+    </div>
+  </section>
+  <section class="pad">
+    <div class="wrap">
+      <div class="sec-head"><span class="eyebrow" data-r>Mon approche</span><h2 class="words" data-split>Accueillir, exprimer, cheminer</h2><p class="lead" data-r>Je crois que la création artistique peut ouvrir un espace d'expression lorsque les mots sont difficiles à trouver.</p></div>
+      <div class="trio">
+        <div data-r style="--i:0"><b>Accueillir</b><span>Vous offrir un espace d'écoute dans lequel vous pouvez déposer vos émotions librement, sans crainte d'être jugé.</span></div>
+        <div data-r style="--i:1"><b>Exprimer</b><span>Vous permettre d'explorer votre monde intérieur à travers la création artistique, sans exigence de performance ou de résultat.</span></div>
+        <div data-r style="--i:2"><b>Cheminer</b><span>Vous accompagner dans la découverte de vos ressources personnelles et dans une meilleure compréhension de vous-même.</span></div>
       </div>
     </div>
   </section>
   <section class="pad" style="padding-top:0">
     <div class="wrap split">
-      <div class="panel" data-r><span class="eyebrow">Pour qui ?</span><h3 style="margin:.6em 0 .5em">Pour toute personne qui traverse une période difficile</h3><ul class="ticks"><li>Anxiété, stress, épuisement</li><li>Deuil, séparation, changements de vie</li><li>Estime de soi, confiance</li><li>Traumatismes, schémas répétitifs</li><li>Enfants et adolescents en difficulté d'expression</li></ul></div>
-      <div class="panel dark" data-r style="--i:1"><span class="eyebrow" style="color:var(--or2)">Une séance type</span><h3 style="margin:.6em 0 .5em">Environ une heure, en trois temps</h3><ul class="ticks"><li><span><b style="color:var(--lin)">Accueil</b> <span class="muted">· on fait le point sur votre semaine, votre état du jour</span></span></li><li><span><b style="color:var(--lin)">Création</b> <span class="muted">· proposition guidée ou création libre</span></span></li><li><span><b style="color:var(--lin)">Échange</b> <span class="muted">· on regarde ensemble ce qui a émergé</span></span></li></ul><button class="btn goldb mag" data-rdv>Prendre rendez-vous</button></div>
+      <div class="panel" data-r><span class="eyebrow">Pour qui ?</span><h3 style="margin:.6em 0 .5em">Pour toute personne qui traverse une période difficile</h3><ul class="ticks" style="margin:0"><li>Anxiété, stress, épuisement</li><li>Deuil, séparation, changements de vie</li><li>Estime de soi, confiance</li><li>Traumatismes, schémas répétitifs</li><li>Enfants et adolescents en difficulté d'expression</li></ul></div>
+      <div class="panel dark" data-r style="--i:1"><span class="eyebrow" style="color:var(--or2)">Quand vous voulez</span><h3 style="margin:.6em 0 .5em">Commencer par une première rencontre</h3><p class="muted">Au cabinet à Montpellier ou en visio, pour faire connaissance et définir ensemble vos objectifs.</p><button class="btn goldb mag" data-rdv style="margin-top:10px">Prendre rendez-vous <svg><use href="#arrowleaf"/></svg></button></div>
     </div>
   </section>
+  <section class="band"><div class="wrap"><blockquote data-r>« L'essentiel n'est pas ce que vous <span class="c c1"><i></i>créez</span>, mais ce que vous <span class="c c2"><i></i>découvrez</span> de vous-même en créant. »</blockquote><cite>Emmanuelle · art-thérapeute</cite></div></section>
 </div>
 
 <!-- ================= RELATION D'AIDE ================= -->
@@ -750,7 +849,7 @@ section{position:relative}
       <div class="crumbs" data-r><a href="#accueil">Accueil</a> · Relation d'aide</div>
       <span class="eyebrow" data-r>Être écouté·e vraiment</span>
       <h1 class="words" data-split>Un espace de parole pour démêler ce qui vous traverse</h1>
-      <p class="lead" data-r>La relation d'aide repose sur une écoute active, empathique et sans jugement. Elle vous aide à mettre de la clarté là où tout semble confus, et à retrouver confiance en vos propres ressources.</p>
+      <p class="lead" data-r>Il arrive que nous traversions des périodes de questionnement, de doute ou de difficulté. La relation d'aide offre un espace d'écoute, de dialogue et de réflexion, dans un cadre bienveillant, confidentiel et sans jugement.</p>
       <div class="hero-cta" data-r><button class="btn mag" data-rdv>Prendre rendez-vous <svg><use href="#arrowleaf"/></svg></button></div>
     </div>
   </section>
@@ -760,7 +859,42 @@ section{position:relative}
       <div class="panel" data-r style="--i:1"><ul class="ticks" style="margin:0"><li>Prendre du recul sur une situation qui vous dépasse</li><li>Sortir des schémas qui se répètent</li><li>Traverser un deuil ou une séparation</li><li>Retrouver l'estime de soi</li><li>Mieux vivre ses relations, en famille ou au travail</li></ul></div>
     </div>
   </section>
-  <section class="band"><div class="wrap"><blockquote data-r>« On ne guérit pas de ce qu'on <span class="c c1"><i></i>tait</span>, on avance avec ce qu'on <span class="c c2"><i></i>dépose</span>. »</blockquote><cite>Relation d'aide · Cabinet Eben-Ezer</cite></div></section>
+  <section class="pad" style="background:#fbf8f2aa">
+    <div class="wrap">
+      <div class="sec-head"><span class="eyebrow" data-r>Notre première rencontre</span><h2 class="words" data-split>Choisir ensemble la forme qui vous correspond</h2><p class="lead" data-r>L'entretien préliminaire permet de faire connaissance et de poser les bases de notre accompagnement. Je prends le temps de comprendre votre situation, vos attentes et vos questionnements.</p></div>
+      <div class="ways">
+        <div class="panel" data-r><span class="eyebrow">Option 1</span><h3>L'accompagnement libre</h3><p>Vous souhaitez un espace d'écoute, de dialogue et de réflexion, sans nécessairement vous engager dans un parcours structuré.</p><p style="margin:0">Les séances s'adaptent aux sujets que vous souhaitez aborder, à vos préoccupations du moment et à l'évolution de vos besoins.</p></div>
+        <div class="panel" data-r style="--i:1"><span class="eyebrow">Option 2</span><h3>Avec un parcours de réflexion</h3><p>Vous souhaitez travailler sur une problématique particulière ou avancer vers un objectif défini.</p><p style="margin:0">Le parcours est construit autour de vos besoins : étapes, thématiques à explorer, exercices, outils pratiques et pistes d'action, tout en respectant votre rythme.</p></div>
+      </div>
+      <div class="panel dark split" data-r style="margin-top:22px;align-items:center"><div><span class="eyebrow" style="color:var(--or2)">Un cadre clair</span><h3 style="margin:.6em 0 .5em">Un contrat d'accompagnement défini ensemble</h3><p class="muted" style="margin:0">L'accompagnement débute après votre acceptation du contrat. Si vos besoins évoluent, nous pouvons le réexaminer d'un commun accord.</p></div>
+      <ul class="ticks" style="margin:0"><li><span class="muted">La forme choisie : libre ou avec un parcours</span></li><li><span class="muted">Les objectifs et les attentes</span></li><li><span class="muted">Les modalités pratiques et le cadre des rencontres</span></li><li><span class="muted">Les engagements réciproques</span></li><li><span class="muted">Les conditions de suivi et d'évolution</span></li></ul></div>
+    </div>
+  </section>
+  <section class="pad">
+    <div class="wrap">
+      <div class="sec-head"><span class="eyebrow" data-r>1 h 10, un temps pour vous</span><h2 class="words" data-split>Le déroulement d'une séance de relation d'aide</h2></div>
+      <div class="timebar" data-r style="max-width:900px;margin-bottom:26px"><div>5 min<small>Accueil</small></div><div class="big">1 h<small>Écoute, réflexion et accompagnement</small></div><div>5 min<small>Clôture</small></div></div>
+      <ol class="flow">
+        <li data-r><span class="n">1</span><div class="box"><div class="top"><h3>L'accueil</h3><span class="dur">5 min</span></div><p>Je vous invite à vous installer confortablement et prends quelques instants pour vous permettre d'arriver sereinement dans cet espace qui vous est consacré. Ce moment marque la transition entre votre quotidien et notre temps d'échange.</p></div></li>
+        <li data-r><span class="n">2</span><div class="box"><div class="top"><h3>L'écoute, la réflexion et l'accompagnement</h3><span class="dur">1 h</span></div><p>C'est le cœur de notre rencontre. À travers une écoute attentive, des reformulations et des questions ouvertes, je vous accompagne dans l'exploration de votre situation.</p><details class="more"><summary>Lire la suite</summary><div><p><strong>Dans un accompagnement libre</strong>, vous exprimez librement ce que vous vivez, ce que vous ressentez et les questionnements qui vous préoccupent. Lorsque cela est pertinent, je peux vous proposer des conseils, des outils ou des pistes de réflexion.</p><p><strong>Dans un parcours de réflexion</strong>, nous avançons progressivement à travers les étapes prévues. Selon les besoins, je peux vous proposer :</p><ul class="ticks"><li>Des questionnements guidés et des exercices d'introspection</li><li>Des supports, des outils de réflexion et des grilles d'analyse</li><li>Des conseils et des pistes d'action</li><li>Des exercices personnels à approfondir entre deux rencontres</li></ul><p>Ces propositions sont des supports à votre réflexion, et non des réponses imposées. Je ne prends pas de décisions à votre place.</p><p class="key">Le parcours offre un cadre structuré, sans pour autant figer votre cheminement.</p></div></details></div></li>
+        <li data-r><span class="n">3</span><div class="box"><div class="top"><h3>La clôture et la prise de rendez-vous</h3><span class="dur">5 min</span></div><p>Si vous le souhaitez, nous revenons sur les éléments importants de notre échange et sur votre ressenti. Puis nous convenons, si nécessaire, de notre prochain rendez-vous.</p><details class="more"><summary>Lire la suite</summary><div><p>Dans le cadre d'un parcours de réflexion, nous pouvons faire le point sur l'étape abordée, envisager la suite et préciser la manière dont vous souhaitez approfondir les exercices proposés.</p></div></details></div></li>
+      </ol>
+    </div>
+  </section>
+  <section class="band"><div class="wrap"><blockquote data-r>« Écouter, <span class="c c1"><i></i>comprendre</span>, réfléchir et <span class="c c2"><i></i>avancer</span>. »</blockquote><cite>Mon approche de la relation d'aide</cite></div></section>
+  <section class="pad">
+    <div class="wrap">
+      <div class="sec-head"><span class="eyebrow" data-r>Mon approche</span><h2 class="words" data-split>Quatre principes essentiels</h2><p class="lead" data-r>Chaque personne possède une histoire, une sensibilité et des ressources qui lui sont propres.</p></div>
+      <div class="trio q">
+        <div data-r style="--i:0"><b>Accueillir</b><span>Un espace d'écoute bienveillant, où vous exprimer librement, sans crainte d'être jugé.</span></div>
+        <div data-r style="--i:1"><b>Comprendre</b><span>Prendre le temps d'explorer avec vous les situations que vous traversez, vos ressentis et vos besoins.</span></div>
+        <div data-r style="--i:2"><b>Réfléchir</b><span>Des parcours, des outils et des conseils adaptés pour envisager de nouvelles perspectives.</span></div>
+        <div data-r style="--i:3"><b>Avancer</b><span>Identifier des pistes d'action, en respectant vos choix, vos valeurs et votre autonomie.</span></div>
+      </div>
+      <p class="small-print" data-r style="margin:34px 0 28px">La relation d'aide constitue un accompagnement de soutien et de réflexion personnelle. Elle ne se substitue pas à un suivi médical, psychologique ou psychothérapeutique lorsque celui-ci est nécessaire.</p>
+      <button class="btn mag" data-rdv data-r>Prendre rendez-vous <svg><use href="#arrowleaf"/></svg></button>
+    </div>
+  </section>
 </div>
 
 <!-- ================= ATELIERS ================= -->
@@ -774,17 +908,29 @@ section{position:relative}
     </div>
   </section>
   <section class="pad" style="padding-top:20px">
-    <div class="wrap">
-      <div class="workshops">
-        <article class="ws" data-r style="--i:0"><div class="top"><svg width="100%" height="100%" viewBox="0 0 400 190" preserveAspectRatio="xMidYMid slice"><g filter="url(#wc)"><ellipse cx="140" cy="90" rx="160" ry="90" fill="#B7C59A" opacity=".6"/><ellipse cx="300" cy="110" rx="120" ry="80" fill="#7FA295" opacity=".35"/></g><g transform="translate(200 95)"><use href="#mark-a" x="-60" y="-60" width="120" height="120"/></g></svg></div><div class="body"><span class="meta">Atelier · 2 h · 6 pers. max</span><h3>Mon arbre de vie</h3><p>Racines, tronc, branches : dessiner son arbre pour regarder d'où l'on vient et vers où l'on pousse.</p><span class="tag-demo" style="align-self:flex-start">Dates à venir</span></div></article>
-        <article class="ws" data-r style="--i:1"><div class="top"><svg width="100%" height="100%" viewBox="0 0 400 190" preserveAspectRatio="xMidYMid slice"><g filter="url(#wc)"><ellipse cx="120" cy="80" rx="140" ry="90" fill="#D8BF8A" opacity=".55"/><ellipse cx="270" cy="110" rx="150" ry="80" fill="#CDB0A6" opacity=".45"/><ellipse cx="220" cy="60" rx="80" ry="50" fill="#B7C59A" opacity=".5"/></g></svg></div><div class="body"><span class="meta">Atelier · 2 h · 6 pers. max</span><h3>Couleurs d'émotions</h3><p>Donner une couleur à ce que l'on ressent, pour mieux l'accueillir et le comprendre.</p><span class="tag-demo" style="align-self:flex-start">Dates à venir</span></div></article>
-        <article class="ws" data-r style="--i:2"><div class="top"><svg width="100%" height="100%" viewBox="0 0 400 190" preserveAspectRatio="xMidYMid slice"><g filter="url(#wc)"><ellipse cx="200" cy="100" rx="190" ry="90" fill="#E9DCC4" opacity=".9"/><ellipse cx="300" cy="70" rx="90" ry="60" fill="#8FA37A" opacity=".4"/></g><g stroke="#2F4A3A" stroke-width="2" opacity=".55" stroke-linecap="round"><path d="M120 80h160M120 100h130M120 120h150"/></g></svg></div><div class="body"><span class="meta">Atelier · 2 h · 6 pers. max</span><h3>Lettres à soi</h3><p>Écriture et collage : écrire à l'enfant que l'on a été, ou à la personne que l'on devient.</p><span class="tag-demo" style="align-self:flex-start">Dates à venir</span></div></article>
+    <div class="wrap cycle">
+      <figure data-r="drift"><img src="img/foret.jpg" alt="Une forêt d'arbres créée avec des empreintes de feuilles, de la peinture et des végétaux" width="1400" height="991" loading="lazy"></figure>
+      <div>
+        <span class="eyebrow" data-r>Le prochain cycle</span>
+        <h2 class="words" data-split style="margin:.5em 0 .4em">Une forêt, mille histoires</h2>
+        <p class="lead" data-r>Trois générations, une seule œuvre. Une forêt se compose d'arbres différents : chacun a sa forme, son histoire, sa place. Chaque groupe accueille ce qui a été fait avant lui, sans l'effacer.</p>
+        <p data-r><span class="tag-demo">Dates et lieu à venir</span></p>
       </div>
     </div>
   </section>
   <section class="pad" style="padding-top:0">
+    <div class="wrap">
+      <div class="trio">
+        <div data-r style="--i:0"><span class="pub">Adultes · 2 h 15</span><b style="margin-top:8px">Arbre de vie</b><span>Trouver sa place, reconnaître sa singularité.</span></div>
+        <div data-r style="--i:1"><span class="pub">Aînés · 1 h</span><b style="margin-top:8px">L'empreinte du temps</b><span>Chaque vie laisse une trace.</span></div>
+        <div data-r style="--i:2"><span class="pub">Enfants · 1 h 25</span><b style="margin-top:8px">Les couleurs de demain</b><span>Grandir, découvrir et faire fleurir.</span></div>
+      </div>
+      <div class="panel" data-r style="margin-top:22px;display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between"><div style="flex:1 1 380px"><h3>Et que va-t-on y faire ?</h3><p class="muted" style="margin:8px 0 0">C'est une surprise ! Elle fait partie de l'acte de création : on vient sans rien préparer, et l'on se laisse porter. Groupes de 4 à 6 personnes.</p></div><button class="btn mag" data-rdv="atelier">Être informé des dates <svg><use href="#arrowleaf"/></svg></button></div>
+    </div>
+  </section>
+  <section class="pad" style="padding-top:0">
     <div class="wrap"><div class="panel dark split" data-r style="align-items:center">
-      <div><span class="eyebrow" style="color:var(--or2)">Pour les structures</span><h2 style="margin:.5em 0 .4em">Un projet pour votre association ou établissement ?</h2><p class="muted">Cycles d'ateliers, interventions ponctuelles, journées thématiques : chaque projet est construit avec vos équipes, dans un cadre laïque et adapté à vos publics.</p></div>
+      <div><span class="eyebrow" style="color:var(--or2)">Pour les structures</span><h2 style="margin:.5em 0 .4em">Un projet pour votre association ou établissement ?</h2><p class="muted">Cycles d'ateliers, interventions ponctuelles, journées thématiques : chaque projet est construit avec vos équipes, dans un cadre laïque et adapté à vos publics.</p></div>
       <div><ul class="ticks"><li><span class="muted">Rencontre et analyse de vos besoins</span></li><li><span class="muted">Proposition détaillée et devis</span></li><li><span class="muted">Bilan écrit en fin de cycle</span></li></ul><button class="btn goldb mag" data-rdv="structure">Demander un devis <svg><use href="#arrowleaf"/></svg></button></div>
     </div></div>
   </section>
@@ -794,13 +940,13 @@ section{position:relative}
 <div class="page" data-page="a-propos" data-title="À propos">
   <section class="phero">
     <div class="wrap about">
-      <div class="portrait" data-r="drift"><div class="ring"></div><div class="frame"><span>Portrait d'Emmanuelle</span></div><div class="sig">Emmanuelle</div></div>
+      <div class="portrait" data-r="drift"><div class="ring"></div><div class="frame"><img src="img/emmanuelle.jpg" alt="Emmanuelle, art-thérapeute, souriante dans un miroir ovale, au milieu de ses pinceaux" width="1402" height="1122"></div><div class="sig">Emmanuelle</div></div>
       <div>
         <div class="crumbs" data-r><a href="#accueil">Accueil</a> · À propos</div>
         <span class="eyebrow" data-r>Mon parcours</span>
-        <h1 class="words" data-split style="font-size:clamp(2.4rem,5vw,4.2rem)">Accompagner, c'est marcher à côté</h1>
-        <p class="lead" data-r>Je suis Emmanuelle, art-thérapeute et praticienne en relation d'aide. Je considère la personne dans sa globalité : ce que vous vivez touche souvent bien plus qu'un seul aspect de votre vie.</p>
-        <p class="muted" data-r>Ici, votre histoire : ce qui vous a menée à ce métier, vos formations, vos expériences auprès des publics que vous accompagnez. <span class="tag-demo">texte à rédiger ensemble</span></p>
+        <h1 class="words" data-split style="font-size:clamp(2.2rem,4.4vw,3.6rem)">Accompagner, c'est marcher à côté</h1>
+        <p class="lead" data-r>Je suis Emmanuelle, diplômée en art-thérapie et praticienne en relation d'aide. Je considère la personne dans sa globalité : ce que vous vivez touche souvent bien plus qu'un seul aspect de votre vie.</p>
+        <p class="muted" data-r>Ici, votre histoire : ce qui vous a menée à ce métier, vos formations, vos expériences auprès des publics que vous accompagnez. <span class="tag-demo">texte à rédiger ensemble</span></p>
       </div>
     </div>
   </section>
@@ -808,14 +954,14 @@ section{position:relative}
     <div class="wrap">
       <div class="sec-head"><span class="eyebrow" data-r>Formations & cadre</span><h2 class="words" data-split>Un cadre professionnel et éthique</h2></div>
       <div class="medium">
-        <div data-r style="--i:0"><b>Formation</b><span>Art-thérapie · école et année à préciser</span></div>
+        <div data-r style="--i:0"><b>Formation</b><span>Diplômée en art-thérapie · école et année à préciser</span></div>
         <div data-r style="--i:1"><b>Relation d'aide</b><span>Formation à préciser</span></div>
-        <div data-r style="--i:2"><b>Supervision</b><span>Pratique supervisée régulièrement</span></div>
+        <div data-r style="--i:2"><b>Supervision</b><span>Pratique supervisée régulièrement · à confirmer</span></div>
         <div data-r style="--i:3"><b>Éthique</b><span>Confidentialité et code de déontologie</span></div>
       </div>
     </div>
   </section>
-  <section class="band"><div class="wrap"><blockquote data-r>« Un arbre ne pousse pas plus vite parce qu'on tire sur ses feuilles. Il a besoin de <span class="c c1"><i></i>racines</span> et de <span class="c c2"><i></i>lumière</span>. »</blockquote><cite>Le sens de l'arbre de vie</cite></div></section>
+  <section class="band"><div class="wrap"><blockquote data-r>« Un arbre ne pousse pas plus vite parce qu'on tire sur ses feuilles. Il a besoin de <span class="c c1"><i></i>racines</span> et de <span class="c c2"><i></i>lumière</span>. »</blockquote><cite>Le sens de l'arbre de vie</cite></div></section>
 </div>
 
 <!-- ================= TARIFS ================= -->
@@ -825,14 +971,14 @@ section{position:relative}
       <div class="crumbs" data-r><a href="#accueil">Accueil</a> · Tarifs</div>
       <span class="eyebrow" data-r>Tarifs clairs</span>
       <h1 class="words" data-split>Des tarifs simples, sans surprise</h1>
-      <p class="lead" data-r>Une facture est remise à chaque séance, pour une éventuelle prise en charge par votre mutuelle. <span class="tag-demo">montants à compléter</span></p>
+      <p class="lead" data-r>Une facture est remise à chaque séance, pour une éventuelle prise en charge par votre mutuelle. Au cabinet comme en visio.</p>
     </div>
   </section>
   <section class="pad" style="padding-top:30px">
     <div class="wrap prices">
-      <article class="price" data-r style="--i:0"><span class="eyebrow">Pour commencer</span><h3 style="margin-top:.6em">Séance découverte</h3><div class="amt">— €<small> / 1 h</small></div><ul><li>Faire connaissance</li><li>Définir vos besoins</li><li>Découvrir les médiations</li></ul><button class="btn ghost" data-rdv>Réserver</button></article>
-      <article class="price feat" data-r style="--i:1"><span class="eyebrow" style="color:var(--or2)">Le plus choisi</span><h3 style="margin-top:.6em">Séance individuelle</h3><div class="amt">— €<small> / 1 h</small></div><ul><li>Art-thérapie ou relation d'aide</li><li>Matériel fourni</li><li>Au cabinet à Montpellier</li></ul><button class="btn goldb" data-rdv>Prendre rendez-vous</button></article>
-      <article class="price" data-r style="--i:2"><span class="eyebrow">Accompagnement</span><h3 style="margin-top:.6em">Forfait 5 séances</h3><div class="amt">— €</div><ul><li>Un cheminement suivi</li><li>Un bilan inclus</li><li>Tarif préférentiel</li></ul><button class="btn ghost" data-rdv>Réserver</button></article>
+      <article class="price" data-r style="--i:0"><span class="eyebrow">Dans la durée</span><h3 style="margin-top:.6em">Plusieurs séances</h3><div class="amt" style="font-size:2.3rem">Tarif dégressif</div><ul><li>Pour la réservation de plusieurs séances</li><li>Un cheminement suivi</li><li>Des bilans réguliers</li></ul><button class="btn ghost" data-rdv>En parler ensemble</button></article>
+      <article class="price feat" data-r style="--i:1"><span class="eyebrow" style="color:var(--or2)">Séance individuelle</span><h3 style="margin-top:.6em">Art-thérapie ou relation d'aide</h3><div class="amt"><small>à partir de </small>45 €<small> TTC</small></div><ul><li>Art-thérapie : environ 1 h 30</li><li>Relation d'aide : 1 h 10</li><li>Au cabinet à Montpellier ou en visio</li></ul><button class="btn goldb" data-rdv>Prendre rendez-vous</button></article>
+      <article class="price" data-r style="--i:2"><span class="eyebrow">À plusieurs</span><h3 style="margin-top:.6em">Famille & groupe</h3><div class="amt" style="font-size:2.3rem">Sur devis</div><ul><li>En famille ou en petit groupe</li><li>Une proposition adaptée à votre demande</li></ul><button class="btn ghost" data-rdv>Demander un devis</button></article>
     </div>
     <div class="wrap" style="margin-top:30px"><div class="panel" data-r style="display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center"><div><h3>Ateliers collectifs & structures</h3><p class="muted" style="margin:6px 0 0">Tarif sur devis, selon le nombre de participants et la durée du projet.</p></div><button class="btn" data-rdv="structure">Demander un devis</button></div></div>
   </section>
@@ -858,8 +1004,9 @@ section{position:relative}
       </div>
       <div class="panel" data-r style="--i:1">
         <div class="place"><svg viewBox="0 0 40 40"><g filter="url(#wc)"><circle cx="20" cy="20" r="17" fill="#B7C59A" opacity=".7"/></g><use href="#pin" x="9" y="8" width="22" height="22" style="color:#2F4A3A"/></svg><div><b>Cabinet à Montpellier</b><span>Adresse à préciser · sur rendez-vous</span></div></div>
+        <div class="place"><svg viewBox="0 0 40 40"><g filter="url(#wc)"><circle cx="20" cy="20" r="17" fill="#CDB0A6" opacity=".6"/></g><use href="#video" x="9" y="9" width="22" height="22" style="color:#2F4A3A"/></svg><div><b>En visio</b><span>Où que vous soyez, sur rendez-vous</span></div></div>
         <div class="place"><svg viewBox="0 0 40 40"><g filter="url(#wc)"><circle cx="20" cy="20" r="17" fill="#D8BF8A" opacity=".7"/></g><use href="#pin" x="9" y="8" width="22" height="22" style="color:#2F4A3A"/></svg><div><b>Île-de-France</b><span>Séances et ateliers lors de mes déplacements</span></div></div>
-        <div class="place"><svg viewBox="0 0 40 40"><g filter="url(#wc)"><circle cx="20" cy="20" r="17" fill="#7FA295" opacity=".55"/></g><use href="#heart" x="9" y="9" width="22" height="22" style="color:#2F4A3A"/></svg><div><b>Téléphone & e-mail</b><span>06 00 00 00 00 · contact@ebenezertherapie.com <span class="tag-demo">à confirmer</span></span></div></div>
+        <div class="place"><svg viewBox="0 0 40 40"><g filter="url(#wc)"><circle cx="20" cy="20" r="17" fill="#7FA295" opacity=".55"/></g><use href="#heart" x="9" y="9" width="22" height="22" style="color:#2F4A3A"/></svg><div><b>Téléphone & e-mail</b><span><a href="tel:+33667091233">06 67 09 12 33</a> · <a href="mailto:contact@ebenezertherapie.com">contact@ebenezertherapie.com</a></span></div></div>
       </div>
     </div>
   </section>
@@ -869,10 +1016,10 @@ section{position:relative}
 <footer class="ftr">
   <div class="wrap">
     <div class="grid">
-      <div><a class="brand" href="#accueil"><svg viewBox="0 0 200 200"><use href="#mark-a"/></svg><span><b>Eben-Ezer</b><small>Art-thérapie · Relation d'aide</small></span></a><p class="muted" style="margin-top:20px;max-width:24em;font-size:.92rem">Mettre des mots sur les maux, et des couleurs sur les douleurs. Montpellier · Île-de-France.</p></div>
+      <div><a class="brand" href="#accueil"><svg viewBox="0 0 200 200"><use href="#mark-a"/></svg><span><b>Eben-Ezer</b><small>Art-thérapie · Relation d'aide</small></span></a><p class="muted" style="margin-top:20px;max-width:24em;font-size:.92rem">Mettre des mots sur les maux, et des couleurs sur les douleurs. Montpellier · Île-de-France · En visio.</p></div>
       <div><h4>Accompagnements</h4><ul><li><a href="#art-therapie">Art-thérapie</a></li><li><a href="#relation-aide">Relation d'aide</a></li><li><a href="#ateliers">Ateliers</a></li><li><a href="#tarifs">Tarifs</a></li></ul></div>
       <div><h4>Le cabinet</h4><ul><li><a href="#a-propos">À propos</a></li><li><a href="#contact">Contact</a></li><li><a href="#ateliers">Pour les structures</a></li></ul></div>
-      <div><h4>Rendez-vous</h4><ul><li><button class="replay" data-rdv>Prendre rendez-vous</button></li><li><button class="replay" data-rdv="structure">Demander un devis</button></li><li><button class="replay" id="replay">Revoir « la feuille des mots »</button></li></ul></div>
+      <div><h4>Rendez-vous</h4><ul><li><button class="replay" data-rdv>Prendre rendez-vous</button></li><li><button class="replay" data-rdv="structure">Demander un devis</button></li><li><button class="replay" id="replay">Revoir « la feuille des mots »</button></li></ul></div>
     </div>
     <div class="base"><span>© 2027 Cabinet Eben-Ezer · Mentions légales · Confidentialité</span><span>Maquette interactive · GoNextStep</span></div>
   </div>
@@ -884,15 +1031,15 @@ section{position:relative}
 <!-- Booking drawer -->
 <div class="scrim" id="scrim"></div>
 <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dtitle" aria-hidden="true">
-  <div class="dhead"><div><span class="eyebrow">Premier pas</span><h2 id="dtitle" style="margin-top:.35em">Prendre rendez-vous</h2></div><button class="x" id="dclose" aria-label="Fermer">✕</button></div>
+  <div class="dhead"><div><span class="eyebrow">Premier pas</span><h2 id="dtitle" style="margin-top:.35em">Prendre rendez&#8209;vous</h2></div><button class="x" id="dclose" aria-label="Fermer">✕</button></div>
   <div class="progress" aria-hidden="true">
     <svg class="br" viewBox="0 0 400 40" preserveAspectRatio="none"><path d="M6 20 C80 8 120 30 200 18 S320 10 394 22" fill="none" stroke="#D9C7A6" stroke-width="1.6"/><path id="pdraw" d="M6 20 C80 8 120 30 200 18 S320 10 394 22" fill="none" stroke="#BE9A55" stroke-width="2" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" style="transition:stroke-dashoffset 1s cubic-bezier(.22,.61,.36,1)"/></svg>
     <svg class="pleaf" id="pleaf" viewBox="0 0 100 140"><use href="#leaf"/></svg>
-    <div class="labels"><span class="on">Besoin</span><span>Lieu</span><span>Moment</span><span>Vous</span></div>
+    <div class="labels"><span class="on">Besoin</span><span>Lieu</span><span>Disponibilités</span><span>Vous</span></div>
   </div>
   <form class="dbody" id="rdvForm" novalidate>
     <div class="stp on" data-s="0">
-      <h3>Qu'est-ce qui vous amène ?</h3><p class="muted">Plusieurs choix possibles. Pas d'inquiétude si vous ne savez pas encore.</p>
+      <h3>Qu'est-ce qui vous amène ?</h3><p class="muted">Plusieurs choix possibles. Pas d'inquiétude si vous ne savez pas encore.</p>
       <div class="opts">
         <label class="opt"><input type="checkbox" name="besoin" value="art"><span>Art-thérapie</span></label>
         <label class="opt"><input type="checkbox" name="besoin" value="aide"><span>Relation d'aide</span></label>
@@ -903,15 +1050,16 @@ section{position:relative}
       </div>
     </div>
     <div class="stp" data-s="1">
-      <h3>Où souhaitez-vous être accompagné·e ?</h3><p class="muted">Le cabinet est à Montpellier, avec des déplacements réguliers en Île-de-France.</p>
+      <h3>Où souhaitez-vous être accompagné·e ?</h3><p class="muted">Au cabinet à Montpellier, en visio où que vous soyez, ou lors de mes déplacements en Île-de-France.</p>
       <div class="opts">
         <label class="opt"><input type="radio" name="lieu" value="mtp"><span>Au cabinet, Montpellier</span></label>
+        <label class="opt"><input type="radio" name="lieu" value="visio"><span>En visio</span></label>
         <label class="opt"><input type="radio" name="lieu" value="idf"><span>En Île-de-France</span></label>
         <label class="opt"><input type="radio" name="lieu" value="site"><span>Dans ma structure</span></label>
       </div>
     </div>
     <div class="stp" data-s="2">
-      <h3>Quand êtes-vous plutôt disponible ?</h3><p class="muted">Indicatif : Emmanuelle vous proposera un créneau précis.</p>
+      <h3>Quand êtes-vous plutôt disponible ?</h3><p class="muted">Indicatif : Emmanuelle vous proposera un créneau précis.</p>
       <div class="opts">
         <label class="opt"><input type="checkbox" name="jour" value="lun"><span>Lundi</span></label><label class="opt"><input type="checkbox" name="jour" value="mar"><span>Mardi</span></label><label class="opt"><input type="checkbox" name="jour" value="mer"><span>Mercredi</span></label><label class="opt"><input type="checkbox" name="jour" value="jeu"><span>Jeudi</span></label><label class="opt"><input type="checkbox" name="jour" value="ven"><span>Vendredi</span></label><label class="opt"><input type="checkbox" name="jour" value="sam"><span>Samedi</span></label>
       </div>
@@ -920,7 +1068,7 @@ section{position:relative}
       </div>
     </div>
     <div class="stp" data-s="3">
-      <h3>Comment vous recontacter ?</h3><p class="muted">Vos informations restent strictement confidentielles.</p>
+      <h3>Comment vous recontacter ?</h3><p class="muted">Vos informations restent strictement confidentielles.</p>
       <label class="fld"><span>Prénom</span><input name="prenom" autocomplete="off" placeholder="Votre prénom"></label>
       <label class="fld"><span>Téléphone ou e-mail</span><input name="contact" autocomplete="off" placeholder="Pour que la feuille revienne vers vous"></label>
       <label class="fld"><span>Un mot (facultatif)</span><textarea name="msg" placeholder="Ce que vous souhaitez partager…"></textarea></label>
@@ -933,7 +1081,7 @@ section{position:relative}
       <button type="button" class="btn ghost" id="sentClose">Revenir au site</button>
     </div>
   </form>
-  <p class="demo-note">Maquette : aucune donnée n'est envoyée ni enregistrée.</p>
+  <p class="demo-note">Maquette : aucune donnée n'est envoyée ni enregistrée.</p>
   <div class="dfoot" id="dfoot"><button type="button" class="back" id="back">← Retour</button><button type="button" class="btn" id="next">Continuer <svg><use href="#arrowleaf"/></svg></button></div>
 </aside>
 
@@ -956,7 +1104,7 @@ $$('[data-split]').forEach(el => {
     [...node.childNodes].forEach(n => {
       if (n.nodeType === 3) {
         const frag = document.createDocumentFragment();
-        n.textContent.split(/(\s+)/).forEach(part => {
+        n.textContent.split(/([ \n\t]+)/).forEach(part => {
           if (!part) return;
           if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(part)); return; }
           const s = document.createElement('span'); s.className = 'w'; s.style.setProperty('--i', i++); s.textContent = part; frag.appendChild(s);
@@ -1094,6 +1242,7 @@ addEventListener('scroll', () => {
     const p = $('#path'); if (p) { const r = p.getBoundingClientRect(); const k = Math.max(0, Math.min(1, (H() * .85 - r.top) / (r.height + H() * .3))); bd.style.strokeDashoffset = 1 - k; }
   }
 }, {passive:true});
+$$('[data-scroll]').forEach(b => b.onclick = () => document.getElementById(b.dataset.scroll).scrollIntoView({behavior: RM ? 'auto' : 'smooth'}));
 $('#burger').onclick = () => { const o = document.body.classList.toggle('menu-open'); $('#burger').setAttribute('aria-expanded', o); };
 
 /* ---------- magnetic buttons ---------- */
@@ -1121,7 +1270,7 @@ if (FINE && !RM) {
 const drawer = $('#drawer'), form = $('#rdvForm'), steps = $$('.stp', form), next = $('#next'), back = $('#back'), pleaf = $('#pleaf'), pdraw = $('#pdraw');
 let s = 0, lastFocus = null;
 function setStep(n) {
-  s = n; steps.forEach((el, k) => el.classList.toggle('on', k === n));
+  s = n; steps.forEach((el, k) => el.classList.toggle('on', k === n)); form.scrollTop = 0;
   $$('.progress .labels span').forEach((l, k) => l.classList.toggle('on', k <= n));
   const w = $('.progress').clientWidth;
   pleaf.style.left = (n / 3 * (w - 26)) + 'px'; pleaf.style.transform = `rotate(${[-20, 10, -10, 20][n]}deg)`;
@@ -1133,6 +1282,7 @@ function openRdv(preset) {
   lastFocus = document.activeElement;
   form.reset(); $('#sent').classList.remove('on'); $('#dfoot').style.display = ''; setStep(0);
   if (preset === 'structure') { $('input[value="structure"]', form).checked = true; $('input[value="site"]', form).checked = true; }
+  if (preset === 'atelier') $('input[value="atelier"]', form).checked = true;
   document.body.classList.add('rdv-open'); drawer.setAttribute('aria-hidden', 'false');
   setTimeout(() => $('input', steps[0]).focus({preventScroll:true}), 500);
 }
