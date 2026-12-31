@@ -446,9 +446,15 @@ section{position:relative}
 .contact-grid>*{min-width:0}
 .back{white-space:nowrap}
 @media (min-width:901px){.at-hero{grid-template-columns:1.05fr .95fr}}
+.medium.two{grid-template-columns:1fr 1fr}@media (max-width:600px){.medium.two{grid-template-columns:1fr}}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:34px}.duo .panel{display:flex;flex-direction:column;align-items:flex-start}.duo p{margin:8px 0 20px;flex:1}
+@media (max-width:700px){.duo{grid-template-columns:1fr}}
+.intro2{max-width:44em;margin-top:1em}
+.convic{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(18px,4vw,60px);align-items:center}.convic h2{margin:0}
+@media (max-width:800px){.convic{grid-template-columns:1fr}}
 .medium>*{min-width:0}@media (max-width:360px){.medium{grid-template-columns:1fr}}
 @media (max-width:360px){.dfoot .btn{padding-inline:1.2em}}
-@media (max-width:900px){.price.feat{order:-1}.portrait{margin-bottom:44px}.portrait .sig{right:0}}
+@media (max-width:900px){.portrait{margin-bottom:44px}.portrait .sig{right:0}}
 .media-list{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 26px;padding:0;list-style:none}
 .media-list li{padding:.65em 1.15em;border-radius:99px;border:1px solid #2f4a3a2e;background:var(--lin2);font-size:.9rem;font-weight:500;color:var(--foret)}
 .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
@@ -678,7 +684,7 @@ section{position:relative}
           <path id="branchDraw" d="M0 30 C150 -5 250 60 380 28 S620 0 760 32 S920 50 1000 20" fill="none" stroke="#BE9A55" stroke-width="2.2" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
         </svg>
         <div class="step" data-r style="--i:0"><span class="dot">1</span><h3>Un premier échange</h3><p>Par téléphone, par message ou en visio, on fait connaissance. Vous dites ce qui vous amène, sans engagement.</p></div>
-        <div class="step" data-r style="--i:1"><span class="dot">2</span><h3>La séance découverte</h3><p>C'est l'entretien préliminaire : on pose ensemble le cadre, vos besoins et vos objectifs, au cabinet ou en visio.</p></div>
+        <div class="step" data-r style="--i:1"><span class="dot">2</span><h3>L'entretien préliminaire</h3><p>Une heure pour poser ensemble le cadre, vos besoins et vos objectifs, au cabinet ou en visio (35 €).</p></div>
         <div class="step" data-r style="--i:2"><span class="dot">3</span><h3>Le cheminement</h3><p>Séance après séance, on crée, on parle, on observe. Ce qui était figé se remet en mouvement.</p></div>
         <div class="step" data-r style="--i:3"><span class="dot">4</span><h3>Les bilans</h3><p>Régulièrement, on regarde le chemin parcouru, et on ajuste. Vous restez libre à chaque étape.</p></div>
       </div>
@@ -725,7 +731,7 @@ section{position:relative}
         <h2 class="words" data-split style="margin:.5em 0 .4em">Des ateliers collectifs pensés pour votre structure</h2>
         <p class="lead" data-r>J'interviens auprès des associations, établissements médico-sociaux, structures éducatives et entreprises pour des ateliers d'art-thérapie adaptés à vos publics et à vos objectifs.</p>
         <div class="chips" data-r><span>Associations</span><span>EHPAD & résidences</span><span>Écoles & centres de loisirs</span><span>Structures de soin</span><span>Entreprises & QVT</span></div>
-        <ul class="ticks" data-r><li>Projet co-construit avec vos équipes, cycle ou atelier ponctuel</li><li>Matériel fourni, adapté à tous les publics</li><li>Cadre laïque, respectueux de chacun</li></ul>
+        <ul class="ticks" data-r><li>Projet co-construit avec vos équipes, cycle ou atelier ponctuel</li><li>Matériel fourni, adapté à tous les publics</li><li>Cadre bienveillant, respectueux de chacun</li></ul>
         <button class="btn mag" data-rdv="structure" data-r>Demander un devis <svg><use href="#arrowleaf"/></svg></button>
       </div>
     </div>
@@ -737,7 +743,7 @@ section{position:relative}
       <div>
         <span class="eyebrow" data-r>Qui suis-je</span>
         <h2 class="words" data-split style="margin:.5em 0 .4em">Je considère la personne dans sa globalité</h2>
-        <p class="lead" data-r>Art-thérapeute et praticienne en relation d'aide, je vous accompagne avec douceur pour que vous puissiez retrouver un équilibre, et vos propres ressources. Mon cabinet est un lieu où l'on peut tout déposer, sans crainte d'être jugé.</p>
+        <p class="lead" data-r>Art-thérapeute et spécialiste en relation d'aide, je vous accompagne avec douceur pour que vous puissiez retrouver un équilibre, et vos propres ressources. Mon cabinet est un lieu où l'on peut tout déposer, sans crainte d'être jugé.</p>
         <a class="link" href="#a-propos" data-r>Mon parcours et mon approche <svg width="18" height="18"><use href="#arrowleaf"/></svg></a>
         <div class="values">
           <div data-r style="--i:0"><b>Bienveillance</b><span>Un accueil sans jugement, quelle que soit votre histoire.</span></div>
@@ -764,8 +770,8 @@ section{position:relative}
       <div class="sec-head center"><span class="eyebrow" data-r>Questions fréquentes</span><h2 class="words" data-split>Vous vous demandez peut-être…</h2></div>
       <div class="faq" data-r>
         <details><summary>Faut-il savoir dessiner ou être créatif ?</summary><div class="ans"><p>Non, pas du tout. L'art-thérapie n'est pas un cours : on ne cherche ni le beau, ni la technique. La création sert de support pour exprimer et comprendre ce que vous vivez.</p></div></details>
-        <details><summary>Combien de séances faut-il prévoir ?</summary><div class="ans"><p>Cela dépend de chacun. Certaines personnes viennent pour quelques séances, d'autres pour un accompagnement plus long. Nous en parlons ensemble dès la séance découverte, et vous restez libre à tout moment.</p></div></details>
-        <details><summary>Comment se déroule une séance ?</summary><div class="ans"><p>En art-thérapie, la séance dure environ 1 h 30 : une présentation, un temps de création, un temps d'échange et un retour au calme. En relation d'aide, elle dure 1 h 10. Le déroulement complet est détaillé sur chaque page.</p></div></details>
+        <details><summary>Combien de séances faut-il prévoir ?</summary><div class="ans"><p>Cela dépend de chacun. Certaines personnes viennent pour quelques séances, d'autres pour un accompagnement plus long. Nous en parlons ensemble dès l'entretien préliminaire, et vous restez libre à tout moment.</p></div></details>
+        <details><summary>Comment se déroule une séance ?</summary><div class="ans"><p>En art-thérapie, la séance dure 1 h 30 : une présentation, un temps de création, un temps d'échange et un retour au calme. En relation d'aide, elle dure 1 h 10. Le déroulement complet est détaillé sur chaque page.</p></div></details>
         <details><summary>Peut-on faire les séances à distance ?</summary><div class="ans"><p>Oui. Les séances peuvent se faire au cabinet, à Montpellier, ou en visio. Vous choisissez ce qui vous convient au moment de prendre rendez-vous.</p></div></details>
         <details><summary>Les séances sont-elles prises en charge ?</summary><div class="ans"><p>L'art-thérapie n'est pas remboursée par la Sécurité sociale, mais certaines mutuelles proposent une prise en charge partielle. Une facture vous est remise à chaque séance.</p></div></details>
         <details><summary>Accompagnez-vous les enfants et les adolescents ?</summary><div class="ans"><p>Oui. L'art-thérapie est particulièrement adaptée aux plus jeunes, pour qui la création est un langage naturel. Un premier échange a lieu avec les parents.</p></div></details>
@@ -792,8 +798,9 @@ section{position:relative}
       <div class="crumbs" data-r><a href="#accueil">Accueil</a> · Art-thérapie</div>
       <span class="eyebrow" data-r>Créer pour se dire</span>
       <h1 class="words" data-split>L'art-thérapie, un langage au-delà des mots</h1>
-      <p class="lead" data-r>L'art-thérapie met en mouvement ce qui est caché à l'intérieur de soi. Elle vous offre un espace pour explorer vos émotions, exprimer vos ressentis et cheminer vers une meilleure connaissance de vous-même, à travers la création artistique.</p>
-      <div class="hero-cta" data-r><button class="btn mag" data-rdv>Réserver une séance découverte <svg><use href="#arrowleaf"/></svg></button></div>
+      <p class="lead" data-r>Lorsque les mots ne suffisent pas à exprimer ce que nous ressentons, l'art-thérapie ouvre d'autres voies d'expression. Par la création artistique ou l'expression corporelle, elle permet de donner forme à ce qui nous habite, nous trouble ou nous bouleverse.</p>
+      <p class="muted intro2" data-r>Le processus créatif favorise la détente et le lâcher-prise, laissant ainsi émerger des émotions et des ressentis parfois inconscients. Cette libre expression contribue à apaiser les tensions intérieures, à mieux se comprendre et à retrouver un équilibre propice au bien-être physique, émotionnel et psychique.</p>
+      <div class="hero-cta" data-r><button class="btn mag" data-rdv>Réserver un entretien préliminaire <svg><use href="#arrowleaf"/></svg></button></div>
     </div>
   </section>
   <section class="pad" style="padding-top:20px">
@@ -814,9 +821,9 @@ section{position:relative}
   </section>
   <section class="pad" style="background:#fbf8f2aa">
     <div class="wrap">
-      <div class="sec-head"><span class="eyebrow" data-r>Environ 1 h 30, à votre rythme</span><h2 class="words" data-split>Comment se déroule une séance d'art-thérapie ?</h2><p class="lead" data-r>Chaque personne est unique, chaque parcours est différent. Je vous propose un accompagnement personnalisé, fondé sur l'écoute, la bienveillance et le respect de votre rythme.</p></div>
+      <div class="sec-head"><span class="eyebrow" data-r>1 h 30, à votre rythme</span><h2 class="words" data-split>Comment se déroule une séance d'art-thérapie ?</h2><p class="lead" data-r>Chaque personne est unique, chaque parcours est différent. Je vous propose un accompagnement personnalisé, fondé sur l'écoute, la bienveillance et le respect de votre rythme.</p></div>
       <ol class="flow">
-        <li data-r><span class="n">1</span><div class="box"><div class="top"><h3>Notre première rencontre : l'entretien préliminaire</h3><span class="dur">Avant la création</span></div><p>Un temps de rencontre et d'échange. Je prends le temps de vous écouter, de découvrir votre parcours, de comprendre vos attentes, vos besoins et les difficultés que vous souhaitez aborder.</p><details class="more"><summary>Lire la suite</summary><div><p>Cet entretien se déroule dans un cadre bienveillant, confidentiel et sans jugement. Vous êtes libre de partager ce que vous souhaitez, à votre rythme. Ensemble, nous identifions les objectifs de votre accompagnement.</p><p>À l'issue de cette première rencontre, je prépare votre séance de création, en choisissant une approche artistique adaptée à vos besoins et aux objectifs que nous avons définis.</p></div></details></div></li>
+        <li data-r><span class="n">1</span><div class="box"><div class="top"><h3>Notre première rencontre : l'entretien préliminaire</h3><span class="dur">1 h, avant la création</span></div><p>Un temps de rencontre et d'échange. Je prends le temps de vous écouter, de découvrir votre parcours, de comprendre vos attentes, vos besoins et les difficultés que vous souhaitez aborder.</p><details class="more"><summary>Lire la suite</summary><div><p>Cet entretien se déroule dans un cadre bienveillant, confidentiel et sans jugement. Vous êtes libre de partager ce que vous souhaitez, à votre rythme. Ensemble, nous identifions les objectifs de votre accompagnement.</p><p>À l'issue de cette première rencontre, je prépare votre séance de création, en choisissant une approche artistique adaptée à vos besoins et aux objectifs que nous avons définis.</p></div></details></div></li>
         <li data-r><span class="n">2</span><div class="box"><div class="top"><h3>La présentation de votre séance</h3><span class="dur">5 à 10 min</span></div><p>À partir de notre deuxième rencontre, je vous accueille et vous explique comment va se dérouler la séance : les étapes, les activités et les matériaux que nous allons utiliser.</p><details class="more"><summary>Lire la suite</summary><div><p>Ce moment vous permet de poser vos questions et de vous familiariser avec l'expérience qui vous attend. Il n'existe ni bonne ni mauvaise manière de créer. Vous n'avez rien à réussir, rien à prouver.</p><p class="key">L'essentiel est de vous sentir libre d'explorer et de vous exprimer.</p></div></details></div></li>
         <li data-r><span class="n">3</span><div class="box"><div class="top"><h3>Le temps de création</h3><span class="dur">Environ 45 min</span></div><p>C'est le cœur de notre séance. Je vous invite à explorer votre créativité à travers une activité artistique préparée en fonction de vos besoins et des objectifs de votre accompagnement.</p><details class="more"><summary>Lire la suite</summary><div><p>Durant ce temps, je reste présente pour vous accompagner, vous encourager si nécessaire et respecter vos moments de silence. Je ne cherche pas à orienter votre création ni à lui donner une signification à votre place.</p><p class="key">Votre création vous appartient, tout comme le sens que vous souhaitez lui donner.</p></div></details></div></li>
         <li data-r><span class="n">4</span><div class="box"><div class="top"><h3>Le temps d'échange et de mise en mots</h3><span class="dur">Environ 25 min</span></div><p>Comment vous êtes-vous senti pendant cette activité ? Qu'avez-vous éprouvé ? À travers des questions ouvertes, je vous accompagne dans l'exploration de vos ressentis et de ce que votre réalisation peut représenter à vos yeux.</p><details class="more"><summary>Lire la suite</summary><div><p>Je n'interprète pas votre œuvre à votre place. Je vous aide à explorer ce qu'elle signifie pour vous, sans jugement ni idée préconçue. Vous restez libre de partager vos impressions ou de garder certaines choses pour vous.</p><p>Ce temps d'échange permet de mettre des mots sur votre expérience et de favoriser une meilleure compréhension de vous-même.</p></div></details></div></li>
@@ -849,7 +856,7 @@ section{position:relative}
     <div class="wrap">
       <div class="crumbs" data-r><a href="#accueil">Accueil</a> · Relation d'aide</div>
       <span class="eyebrow" data-r>Être écouté·e vraiment</span>
-      <h1 class="words" data-split>Un espace de parole pour démêler ce qui vous traverse</h1>
+      <h1 class="words" data-split>Un espace de parole pour trouver ou retrouver votre équilibre</h1>
       <p class="lead" data-r>Il arrive que nous traversions des périodes de questionnement, de doute ou de difficulté. La relation d'aide offre un espace d'écoute, de dialogue et de réflexion, dans un cadre bienveillant, confidentiel et sans jugement.</p>
       <div class="hero-cta" data-r><button class="btn mag" data-rdv>Prendre rendez-vous <svg><use href="#arrowleaf"/></svg></button></div>
     </div>
@@ -862,12 +869,12 @@ section{position:relative}
   </section>
   <section class="pad" style="background:#fbf8f2aa">
     <div class="wrap">
-      <div class="sec-head"><span class="eyebrow" data-r>Notre première rencontre</span><h2 class="words" data-split>Choisir ensemble la forme qui vous correspond</h2><p class="lead" data-r>L'entretien préliminaire permet de faire connaissance et de poser les bases de notre accompagnement. Je prends le temps de comprendre votre situation, vos attentes et vos questionnements.</p></div>
+      <div class="sec-head"><span class="eyebrow" data-r>Notre première rencontre</span><h2 class="words" data-split>Choisir ensemble la forme qui vous correspond</h2><p class="lead" data-r>L'entretien préliminaire dure 1 h. Il permet de faire connaissance et de poser les bases de notre accompagnement. Je prends le temps de comprendre votre situation, vos attentes et vos questionnements.</p></div>
       <div class="ways">
         <div class="panel" data-r><span class="eyebrow">Option 1</span><h3>L'accompagnement libre</h3><p>Vous souhaitez un espace d'écoute, de dialogue et de réflexion, sans nécessairement vous engager dans un parcours structuré.</p><p style="margin:0">Les séances s'adaptent aux sujets que vous souhaitez aborder, à vos préoccupations du moment et à l'évolution de vos besoins.</p></div>
         <div class="panel" data-r style="--i:1"><span class="eyebrow">Option 2</span><h3>Avec un parcours de réflexion</h3><p>Vous souhaitez travailler sur une problématique particulière ou avancer vers un objectif défini.</p><p style="margin:0">Le parcours est construit autour de vos besoins : étapes, thématiques à explorer, exercices, outils pratiques et pistes d'action, tout en respectant votre rythme.</p></div>
       </div>
-      <div class="panel dark split" data-r style="margin-top:22px;align-items:center"><div><span class="eyebrow" style="color:var(--or2)">Un cadre clair</span><h3 style="margin:.6em 0 .5em">Un contrat d'accompagnement défini ensemble</h3><p class="muted" style="margin:0">L'accompagnement débute après votre acceptation du contrat. Si vos besoins évoluent, nous pouvons le réexaminer d'un commun accord.</p></div>
+      <div class="panel dark split" data-r style="margin-top:22px;align-items:center"><div><span class="eyebrow" style="color:var(--or2)">Un cadre clair</span><h3 style="margin:.6em 0 .5em">Un accompagnement qui se construit ensemble</h3><p class="muted" style="margin:0">Nous définissons ensemble les objectifs et les modalités de votre accompagnement, en tenant compte de vos besoins et de vos attentes. Au fil des séances, nous pouvons les ajuster selon votre évolution, dans le respect de votre rythme.</p></div>
       <ul class="ticks" style="margin:0"><li><span class="muted">La forme choisie : libre ou avec un parcours</span></li><li><span class="muted">Les objectifs et les attentes</span></li><li><span class="muted">Les modalités pratiques et le cadre des rencontres</span></li><li><span class="muted">Les engagements réciproques</span></li><li><span class="muted">Les conditions de suivi et d'évolution</span></li></ul></div>
     </div>
   </section>
@@ -877,7 +884,7 @@ section{position:relative}
       <div class="timebar" data-r style="max-width:900px;margin-bottom:26px"><div>5 min<small>Accueil</small></div><div class="big">1 h<small>Écoute, réflexion et accompagnement</small></div><div>5 min<small>Clôture</small></div></div>
       <ol class="flow">
         <li data-r><span class="n">1</span><div class="box"><div class="top"><h3>L'accueil</h3><span class="dur">5 min</span></div><p>Je vous invite à vous installer confortablement et prends quelques instants pour vous permettre d'arriver sereinement dans cet espace qui vous est consacré. Ce moment marque la transition entre votre quotidien et notre temps d'échange.</p></div></li>
-        <li data-r><span class="n">2</span><div class="box"><div class="top"><h3>L'écoute, la réflexion et l'accompagnement</h3><span class="dur">1 h</span></div><p>C'est le cœur de notre rencontre. À travers une écoute attentive, des reformulations et des questions ouvertes, je vous accompagne dans l'exploration de votre situation.</p><details class="more"><summary>Lire la suite</summary><div><p><strong>Dans un accompagnement libre</strong>, vous exprimez librement ce que vous vivez, ce que vous ressentez et les questionnements qui vous préoccupent. Lorsque cela est pertinent, je peux vous proposer des conseils, des outils ou des pistes de réflexion.</p><p><strong>Dans un parcours de réflexion</strong>, nous avançons progressivement à travers les étapes prévues. Selon les besoins, je peux vous proposer :</p><ul class="ticks"><li>Des questionnements guidés et des exercices d'introspection</li><li>Des supports, des outils de réflexion et des grilles d'analyse</li><li>Des conseils et des pistes d'action</li><li>Des exercices personnels à approfondir entre deux rencontres</li></ul><p>Ces propositions sont des supports à votre réflexion, et non des réponses imposées. Je ne prends pas de décisions à votre place.</p><p class="key">Le parcours offre un cadre structuré, sans pour autant figer votre cheminement.</p></div></details></div></li>
+        <li data-r><span class="n">2</span><div class="box"><div class="top"><h3>L'écoute, la réflexion et l'accompagnement</h3><span class="dur">1 h</span></div><p>C'est le cœur de notre rencontre. À travers une écoute attentive, des reformulations et des questions ouvertes, je vous accompagne dans l'exploration de votre situation.</p><details class="more"><summary>Lire la suite</summary><div><p><strong>Dans un accompagnement libre</strong>, vous êtes invité à partager ce que vous vivez, ce que vous ressentez et les questions qui vous préoccupent. Au fil de nos échanges, et en fonction de vos besoins, je peux vous proposer des conseils, des outils ou des pistes de réflexion pour vous aider à avancer.</p><p><strong>Dans un parcours de réflexion</strong>, nous avançons progressivement à travers les étapes prévues. Selon les besoins, je peux vous proposer :</p><ul class="ticks"><li>Des questionnements guidés et des exercices d'introspection</li><li>Des supports, des outils de réflexion et des grilles d'analyse</li><li>Des conseils et des pistes d'action</li><li>Des exercices personnels à approfondir entre deux rencontres</li></ul><p>Ces propositions sont des supports à votre réflexion, et non des réponses imposées. Je ne prends pas de décisions à votre place.</p><p class="key">Le parcours offre un cadre structuré, sans pour autant figer votre cheminement.</p></div></details></div></li>
         <li data-r><span class="n">3</span><div class="box"><div class="top"><h3>La clôture et la prise de rendez-vous</h3><span class="dur">5 min</span></div><p>Si vous le souhaitez, nous revenons sur les éléments importants de notre échange et sur votre ressenti. Puis nous convenons, si nécessaire, de notre prochain rendez-vous.</p><details class="more"><summary>Lire la suite</summary><div><p>Dans le cadre d'un parcours de réflexion, nous pouvons faire le point sur l'étape abordée, envisager la suite et préciser la manière dont vous souhaitez approfondir les exercices proposés.</p></div></details></div></li>
       </ol>
     </div>
@@ -892,7 +899,7 @@ section{position:relative}
         <div data-r style="--i:2"><b>Réfléchir</b><span>Des parcours, des outils et des conseils adaptés pour envisager de nouvelles perspectives.</span></div>
         <div data-r style="--i:3"><b>Avancer</b><span>Identifier des pistes d'action, en respectant vos choix, vos valeurs et votre autonomie.</span></div>
       </div>
-      <p class="small-print" data-r style="margin:34px 0 28px">La relation d'aide constitue un accompagnement de soutien et de réflexion personnelle. Elle ne se substitue pas à un suivi médical, psychologique ou psychothérapeutique lorsque celui-ci est nécessaire.</p>
+      <p class="small-print" data-r style="margin:34px 0 28px">La relation d'aide offre un espace de soutien et de réflexion personnelle. Elle peut venir en complément d'autres formes d'accompagnement, sans se substituer aux soins, aux traitements ou aux suivis nécessaires à votre santé physique et mentale.</p>
       <button class="btn mag" data-rdv data-r>Prendre rendez-vous <svg><use href="#arrowleaf"/></svg></button>
     </div>
   </section>
@@ -922,7 +929,7 @@ section{position:relative}
   </section>
   <section class="pad" style="padding-top:0">
     <div class="wrap"><div class="panel dark split" data-r style="align-items:center">
-      <div><span class="eyebrow" style="color:var(--or2)">Pour les structures</span><h2 style="margin:.5em 0 .4em">Un projet pour votre association ou établissement ?</h2><p class="muted">Cycles d'ateliers, interventions ponctuelles, journées thématiques : chaque projet est construit avec vos équipes, dans un cadre laïque et adapté à vos publics.</p></div>
+      <div><span class="eyebrow" style="color:var(--or2)">Pour les structures</span><h2 style="margin:.5em 0 .4em">Un projet pour votre association ou établissement ?</h2><p class="muted">Cycles d'ateliers, interventions ponctuelles, journées thématiques : chaque projet est construit avec vos équipes, dans un cadre adapté à vos publics.</p></div>
       <div><ul class="ticks"><li><span class="muted">Rencontre et analyse de vos besoins</span></li><li><span class="muted">Proposition détaillée et devis</span></li><li><span class="muted">Bilan écrit en fin de cycle</span></li></ul><button class="btn goldb mag" data-rdv="structure">Demander un devis <svg><use href="#arrowleaf"/></svg></button></div>
     </div></div>
   </section>
@@ -931,25 +938,28 @@ section{position:relative}
 <!-- ================= A PROPOS ================= -->
 <div class="page" data-page="a-propos" data-title="À propos">
   <section class="phero">
-    <div class="wrap about">
+    <div class="wrap about bio">
       <div class="portrait" data-r="drift"><div class="ring"></div><div class="frame"><img src="img/emmanuelle.jpg" alt="Emmanuelle, art-thérapeute, souriante dans un miroir ovale, au milieu de ses pinceaux" width="1402" height="1122"></div><div class="sig">Emmanuelle</div></div>
       <div>
         <div class="crumbs" data-r><a href="#accueil">Accueil</a> · À propos</div>
-        <span class="eyebrow" data-r>Mon parcours</span>
-        <h1 class="words" data-split style="font-size:clamp(2.2rem,4.4vw,3.6rem)">Accompagner, c'est marcher à côté</h1>
-        <p class="lead" data-r>Je suis Emmanuelle, diplômée en art-thérapie et praticienne en relation d'aide. Je considère la personne dans sa globalité : ce que vous vivez touche souvent bien plus qu'un seul aspect de votre vie.</p>
-        <p class="muted" data-r>Ici, votre histoire : ce qui vous a menée à ce métier, vos formations, vos expériences auprès des publics que vous accompagnez. <span class="tag-demo">texte à rédiger ensemble</span></p>
+        <span class="eyebrow" data-r>Qui suis-je ?</span>
+        <h1 class="words" data-split style="font-size:clamp(2.2rem,4.4vw,3.6rem)">Quand l'histoire personnelle donne naissance à une vocation</h1>
+        <p class="lead" data-r>Je m'appelle Emmanuelle, je suis <strong style="color:var(--foret);font-weight:600">art-thérapeute et spécialiste en relation d'aide</strong>, fondatrice du cabinet Eben-Ezer.</p>
+        <p class="muted" data-r>Mon parcours professionnel est intimement lié à mon histoire personnelle. Aînée d'une mère née sourde et muette, j'ai appris, dès l'âge de quatre ans, à être sa voix auprès du monde extérieur.</p>
+        <p class="muted" data-r>Très tôt, j'ai été témoin de la frustration que peut engendrer la difficulté à se faire comprendre, mais aussi de l'immense soulagement que procure le fait de pouvoir enfin s'exprimer et être entendu.</p>
+        <p class="muted" data-r>Cette expérience a profondément façonné ma sensibilité et ma manière d'accompagner l'autre. Elle m'a appris combien la liberté d'expression est essentielle à notre équilibre et à notre bien-être.</p>
       </div>
     </div>
   </section>
   <section class="pad" style="padding-top:20px">
+    <div class="wrap"><div class="panel convic" data-r><h2>Une conviction nourrie par l'expérience</h2><p class="lead" style="margin:0">Au fil de mon parcours, j'ai accompagné des enfants, des adolescents, des femmes et des hommes confrontés à des histoires de vie particulièrement douloureuses.</p></div></div>
+  </section>
+  <section class="pad" style="padding-top:0">
     <div class="wrap">
       <div class="sec-head"><span class="eyebrow" data-r>Formations & cadre</span><h2 class="words" data-split>Un cadre professionnel et éthique</h2></div>
-      <div class="medium">
-        <div data-r style="--i:0"><b>Formation</b><span>Diplômée en art-thérapie · école et année à préciser</span></div>
-        <div data-r style="--i:1"><b>Relation d'aide</b><span>Formation à préciser</span></div>
-        <div data-r style="--i:2"><b>Supervision</b><span>Pratique supervisée régulièrement · à confirmer</span></div>
-        <div data-r style="--i:3"><b>Éthique</b><span>Confidentialité et code de déontologie</span></div>
+      <div class="medium two">
+        <div data-r style="--i:0"><b>Formation</b><span>Art-thérapie et relation d'aide, KOREVA</span></div>
+        <div data-r style="--i:1"><b>Éthique</b><span>Confidentialité et <a href="https://chambre-syndicale-art-therapie.fr/code-deontologie.html" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">code de déontologie</a></span></div>
       </div>
     </div>
   </section>
@@ -968,11 +978,15 @@ section{position:relative}
   </section>
   <section class="pad" style="padding-top:30px">
     <div class="wrap prices">
-      <article class="price" data-r style="--i:0"><span class="eyebrow">Dans la durée</span><h3 style="margin-top:.6em">Plusieurs séances</h3><div class="amt" style="font-size:2.3rem">Tarif dégressif</div><ul><li>Pour la réservation de plusieurs séances</li><li>Un cheminement suivi</li><li>Des bilans réguliers</li></ul><button class="btn ghost" data-rdv>En parler ensemble</button></article>
-      <article class="price feat" data-r style="--i:1"><span class="eyebrow" style="color:var(--or2)">Séance individuelle</span><h3 style="margin-top:.6em">Art-thérapie ou relation d'aide</h3><div class="amt"><small>à partir de </small>45 €<small> TTC</small></div><ul><li>Art-thérapie : environ 1 h 30</li><li>Relation d'aide : 1 h 10</li><li>Au cabinet à Montpellier ou en visio</li></ul><button class="btn goldb" data-rdv>Prendre rendez-vous</button></article>
-      <article class="price" data-r style="--i:2"><span class="eyebrow">À plusieurs</span><h3 style="margin-top:.6em">Famille & groupe</h3><div class="amt" style="font-size:2.3rem">Sur devis</div><ul><li>En famille ou en petit groupe</li><li>Une proposition adaptée à votre demande</li></ul><button class="btn ghost" data-rdv>Demander un devis</button></article>
+      <article class="price" data-r style="--i:0"><span class="eyebrow">Pour commencer</span><h3 style="margin-top:.6em">Entretien préliminaire</h3><div class="amt">35 €<small> TTC</small></div><ul><li>Durée : 1 h</li><li>Faire connaissance et poser le cadre</li><li>Définir ensemble vos objectifs</li></ul><button class="btn ghost" data-rdv>Prendre rendez-vous</button></article>
+      <article class="price feat" data-r style="--i:1"><span class="eyebrow" style="color:var(--or2)">Créer pour se dire</span><h3 style="margin-top:.6em">Art-thérapie</h3><div class="amt"><small>à partir de </small>45 €<small> TTC</small></div><ul><li>Durée : 1 h 30</li><li>Selon les médiums utilisés et le type de séance : solo, couple ou groupe</li><li>Au cabinet à Montpellier ou en visio</li></ul><button class="btn goldb" data-rdv>Prendre rendez-vous</button></article>
+      <article class="price" data-r style="--i:2"><span class="eyebrow">Être écouté·e vraiment</span><h3 style="margin-top:.6em">Relation d'aide</h3><div class="amt"><small>à partir de </small>35 €<small> TTC</small></div><ul><li>Durée : 1 h 10</li><li>Accompagnement libre ou avec un parcours</li><li>Au cabinet à Montpellier ou en visio</li></ul><button class="btn ghost" data-rdv>Prendre rendez-vous</button></article>
     </div>
-    <div class="wrap" style="margin-top:30px"><div class="panel" data-r style="display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center"><div><h3>Ateliers collectifs & structures</h3><p class="muted" style="margin:6px 0 0">Tarif sur devis, selon le nombre de participants et la durée du projet.</p></div><button class="btn" data-rdv="structure">Demander un devis</button></div></div>
+    <div class="wrap duo">
+      <div class="panel" data-r><h3>Plusieurs séances</h3><p class="muted">Tarif dégressif pour la réservation de plusieurs séances.</p><button class="btn ghost" data-rdv>En parler ensemble</button></div>
+      <div class="panel" data-r style="--i:1"><h3>Famille & groupe</h3><p class="muted">Tarif sur devis, pour une proposition adaptée à votre demande.</p><button class="btn ghost" data-rdv>Demander un devis</button></div>
+    </div>
+    <div class="wrap" style="margin-top:22px"><div class="panel" data-r style="display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center"><div><h3>Ateliers collectifs & structures</h3><p class="muted" style="margin:6px 0 0">Tarif sur devis, selon le nombre de participants et la durée du projet.</p></div><button class="btn" data-rdv="structure">Demander un devis</button></div></div>
   </section>
 </div>
 
